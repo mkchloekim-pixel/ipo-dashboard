@@ -134,7 +134,7 @@
        "url": "https://www.socialvalue.kr/news/view/1065592175821950"
       }
      ],
-     "n_done": 14,
+     "n_done": 13,
      "n_plan": 3,
      "level": "confirmed",
      "tag": "new",
@@ -195,7 +195,7 @@
        "url": "https://www.news1.kr/industry/distribution/6347120"
       }
      ],
-     "n_done": 6,
+     "n_done": 7,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2847,5 +2847,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-11-29T12:58:43 KST"
+ "_updated": "2026-11-29T16:21:00 KST"
 }
