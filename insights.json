@@ -135,7 +135,38 @@
       }
      ],
      "n_done": 13,
-     "n_plan": 3,
+     "n_plan": 2,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.11",
+     "key": true
+    },
+    {
+     "region": "미국",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "무신사가 일본, 미국, 태국 등 해외 13개 지역에서 직접 판매하는 무신사 글로벌 스토어도 올해 3분기 거래액이 전년 동기보다 145.1% 늘어난 것으로 집계됐다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 3분기 누적 수출액 작년比 4.9배 '급증'…역대 최대",
+       "url": "https://www.slist.kr/news/articleView.html?idxno=785405"
+      },
+      {
+       "date": "2026.11",
+       "text": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로...",
+       "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203808"
+      }
+     ],
+     "n_done": 2,
+     "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.11",
@@ -195,7 +226,7 @@
        "url": "https://www.news1.kr/industry/distribution/6347120"
       }
      ],
-     "n_done": 7,
+     "n_done": 6,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -259,7 +290,7 @@
        "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=285639"
       }
      ],
-     "n_done": 9,
+     "n_done": 10,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -268,27 +299,6 @@
      "note": "중국(상하이) 법인 운영",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
-    },
-    {
-     "region": "미국",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "무신사가 일본, 미국, 태국 등 해외 13개 지역에서 직접 판매하는 무신사 글로벌 스토어도 올해 3분기 거래액이 전년 동기보다 145.1% 늘어난 것으로 집계됐다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 3분기 누적 수출액 작년比 4.9배 '급증'…역대 최대",
-       "url": "https://www.slist.kr/news/articleView.html?idxno=785405"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.11",
-     "key": false
     },
     {
      "region": "캐나다",
@@ -2203,67 +2213,6 @@
    },
    "global": [
     {
-     "region": "중국",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "컨템포러리 패션 브랜드 '마르디 메크르디' 등을 운영하는 이 회사가 중국 내 라이선스 사업을 종료하고 현지 법인 중심의 직접 진출 체제로 전환하는 과정에서, 물…",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "[특징주] 피스피스스튜디오, 100억 규모 자사주 전량 소각 결정에 20%대...",
-       "url": "https://www.widedaily.com/news/articleView.html?idxno=303869"
-      },
-      {
-       "date": "2026.11",
-       "text": "마르디메크르디, 중국 직진출 후 첫 광군제서 60억 원대 판매",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "마르디메크르디, 중국 직진출 후 첫 광군제서 60억 원대 판매",
-       "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229080"
-      },
-      {
-       "date": "2026.10",
-       "text": "피스피스스튜디오는 올해 상반기 중국 현지 법인을 설립한 뒤 지난 6월 직진출 온라인 판매 첫날에도 약",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "피스피스스튜디오, 중국 광군제 흥행...\"첫날 마르디 메크르디 판매 15억...",
-       "url": "http://www.paxetv.com/news/articleView.html?idxno=285254"
-      },
-      {
-       "date": "2026.10",
-       "text": "피스피스스튜디오는 올해 상반기 중국 현지에 마르디메크르디 법인을 설립하고, 지난 6월 중국 직진출 공식 온라인 판매 첫날 약 6억 원의 판매액을 기록하기도 했다",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "마르디메크르디, 中 광군제 사전 판촉 첫날 판매액 15억 넘",
-       "url": "https://www.fashionbiz.co.kr/article/230600"
-      },
-      {
-       "date": "2026.10",
-       "text": "[사진=피스피스스튜디오] 피스피스스튜디오는 올해 상반기 중국 현지에 마르디 메크르디 법인을 설립했다",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "피스피스스튜디오, '마르디 메크르디' 中 광군제 사전 판촉 첫날 약 15억...",
-       "url": "https://www.newspim.com/news/view/20261027000130"
-      }
-     ],
-     "n_done": 6,
-     "n_plan": 2,
-     "level": "confirmed",
-     "tag": "new",
-     "date": "2026.11",
-     "key": true
-    },
-    {
      "region": "동남아",
      "items": [
       {
@@ -2293,6 +2242,67 @@
      "tag": "expand",
      "date": "2026.11",
      "key": true
+    },
+    {
+     "region": "중국",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "컨템포러리 패션 브랜드 '마르디 메크르디' 등을 운영하는 이 회사가 중국 내 라이선스 사업을 종료하고 현지 법인 중심의 직접 진출 체제로 전환하는 과정에서, 물…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "[특징주] 피스피스스튜디오, 100억 규모 자사주 전량 소각 결정에 20%대...",
+       "url": "https://www.widedaily.com/news/articleView.html?idxno=303869"
+      },
+      {
+       "date": "2026.11",
+       "text": "마르디메크르디, 중국 직진출 후 첫 광군제서 60억 원대 판매",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "마르디메크르디, 중국 직진출 후 첫 광군제서 60억 원대 판매",
+       "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229080"
+      },
+      {
+       "date": "2026.11",
+       "text": "한편 피스피스스튜디오는 중국 시장에서 기존 라이선스 중심의 사업구조를 현지 법인 기반의 직진출 체제로 전환하고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "피스피스스튜디오, 태국·마카오·인도네시아 판매 거점 확대",
+       "url": "https://view.asiae.co.kr/article/2026110408585096180"
+      },
+      {
+       "date": "2026.10",
+       "text": "피스피스스튜디오는 올해 상반기 중국 현지 법인을 설립한 뒤 지난 6월 직진출 온라인 판매 첫날에도 약",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "피스피스스튜디오, 중국 광군제 흥행...\"첫날 마르디 메크르디 판매 15억...",
+       "url": "http://www.paxetv.com/news/articleView.html?idxno=285254"
+      },
+      {
+       "date": "2026.10",
+       "text": "피스피스스튜디오는 올해 상반기 중국 현지에 마르디메크르디 법인을 설립하고, 지난 6월 중국 직진출 공식 온라인 판매 첫날 약 6억 원의 판매액을 기록하기도 했다",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "마르디메크르디, 中 광군제 사전 판촉 첫날 판매액 15억 넘",
+       "url": "https://www.fashionbiz.co.kr/article/230600"
+      }
+     ],
+     "n_done": 7,
+     "n_plan": 2,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.11",
+     "key": false
     },
     {
      "region": "일본",
@@ -2868,5 +2878,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-11-30T13:32:52 KST"
+ "_updated": "2026-11-30T17:10:26 KST"
 }
