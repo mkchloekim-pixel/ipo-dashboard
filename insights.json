@@ -259,7 +259,7 @@
        "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=285639"
       }
      ],
-     "n_done": 10,
+     "n_done": 9,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -281,6 +281,27 @@
        "past": false,
        "hl": "무신사, 3분기 누적 수출액 작년比 4.9배 '급증'…역대 최대",
        "url": "https://www.slist.kr/news/articleView.html?idxno=785405"
+      }
+     ],
+     "n_done": 1,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.11",
+     "key": false
+    },
+    {
+     "region": "캐나다",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "캐나다구스, 무신사 엠프티 성수에 팝업 오픈",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "캐나다구스, 무신사 엠프티 성수에 팝업 오픈",
+       "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229325"
       }
      ],
      "n_done": 1,
@@ -2847,5 +2868,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-11-29T19:57:21 KST"
+ "_updated": "2026-11-30T13:32:52 KST"
 }
