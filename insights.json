@@ -123,7 +123,7 @@
        "url": "https://biz.sbs.co.kr/article_hub/20000346278?division=NAVER"
       }
      ],
-     "n_done": 15,
+     "n_done": 14,
      "n_plan": 3,
      "level": "confirmed",
      "tag": "new",
@@ -184,7 +184,7 @@
        "url": "https://www.mt.co.kr/living/2026/11/09/2026110916115223630"
       }
      ],
-     "n_done": 11,
+     "n_done": 10,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2878,5 +2878,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-02T01:02:02 KST"
+ "_updated": "2026-12-02T01:39:48 KST"
 }
