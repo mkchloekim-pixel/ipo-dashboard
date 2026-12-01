@@ -134,7 +134,7 @@
        "url": "https://www.socialvalue.kr/news/view/1065592175821950"
       }
      ],
-     "n_done": 15,
+     "n_done": 13,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "new",
@@ -1929,19 +1929,9 @@
        "past": false,
        "hl": "K-뷰티 성분주의 ‘성분에디터’, 인도네시아 상륙…소시올라 독점 유통",
        "url": "https://www.g-enews.com/view.php?ud=2025121007525960850c8c1c064d_1"
-      },
-      {
-       "date": "2025.11",
-       "text": "성분에디터, 인도네시아 최대 뷰티 플랫폼 '소시올라' 입점",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "성분에디터, 인도네시아 최대 뷰티 플랫폼 '소시올라' 입점",
-       "url": "https://www.gokorea.kr/news/articleView.html?idxno=846151"
       }
      ],
-     "n_done": 3,
+     "n_done": 2,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2878,5 +2868,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-11-30T21:15:13 KST"
+ "_updated": "2026-12-01T21:19:37 KST"
 }
