@@ -19,29 +19,18 @@
      "key": true
     },
     {
-     "region": "홍콩",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외 ...",
-       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=397683"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "new",
-     "date": "2026.11",
-     "key": true
-    },
-    {
      "region": "유럽",
      "items": [
+      {
+       "date": "2026.12",
+       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "플랫폼 수수료 추격하는 PB…무신사의 달라진 성장 공식",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430475"
+      },
       {
        "date": "2026.11",
        "text": "무신사, 내년 유럽 온라인 시장 진출…‘글로벌 스토어’ 확대",
@@ -73,16 +62,26 @@
        "url": "https://www.mt.co.kr/living/2026/11/26/2026112517384548425"
       }
      ],
-     "n_done": 1,
+     "n_done": 2,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "new",
-     "date": "2026.11",
+     "date": "2026.12",
      "key": true
     },
     {
      "region": "동남아",
      "items": [
+      {
+       "date": "2026.12",
+       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "플랫폼 수수료 추격하는 PB…무신사의 달라진 성장 공식",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430475"
+      },
       {
        "date": "2026.11",
        "text": "첫매장 진출후 5년만 성과 中상하이 등 해외점포 7개 \"日·동남아 출점 늘릴 것\" K패션의 인기를 주도하고 있는 무신사가 첫 오프라인 매장을 연 지 5년 만에…",
@@ -122,20 +121,95 @@
        "past": false,
        "hl": "무신사, 태국서 K패션 선보인다…현지 유통기업과 맞손",
        "url": "https://biz.sbs.co.kr/article_hub/20000346278?division=NAVER"
+      }
+     ],
+     "n_done": 15,
+     "n_plan": 3,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
+     "region": "중국",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "플랫폼 수수료 추격하는 PB…무신사의 달라진 성장 공식",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430475"
       },
       {
        "date": "2026.11",
-       "text": "무신사, 태국 센트럴 계열사와 독점 유통 계약…동남아 다섯 번째 진출",
+       "text": "무신사는 지난해 12월 중국 상하이에 첫 오프라인 매장 2곳을 열며 해외 시장에 진출했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "무신사 “매장 100개 시대”…외국인 주문이 절반 넘었다",
+       "url": "https://biz.heraldcorp.com/article/10929961?ref=naver"
+      },
+      {
+       "date": "2026.11",
+       "text": "무신사 스탠다드는 중국과 일본 등 해외시장에서 국내에 출시한 상품을 중심으로 판매하고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "유니클로처럼 유명 디자이너 영입한 무신사…가격도 달라질까",
+       "url": "https://economist.co.kr/article/view/ecn202611060044"
+      },
+      {
+       "date": "2026.11",
+       "text": "무신사, 中 선전 매장 2곳 동시 개점···첫 주말 4만명 몰려",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": true,
+       "hl": "무신사, 中 선전 매장 2곳 동시 개점···첫 주말 4만명 몰려",
+       "url": "https://www.smartbizn.com/news/articleView.html?idxno=158192"
+      },
+      {
+       "date": "2026.11",
+       "text": "지난해 12월 중국 상하이에 첫 매장 2곳을 열며 해외 오프라인 시장에 진출한 뒤 상하이, 항저우에 이어 지난달 31일 선전까지 5개를 더 열었다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "무신사 매장 찾은 사람만 1억명…5년 만에 100호점 열었다",
+       "url": "https://www.mt.co.kr/living/2026/11/09/2026110916115223630"
+      }
+     ],
+     "n_done": 11,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "중국(상하이) 법인 운영",
+     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
+     "key": true
+    },
+    {
+     "region": "홍콩",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외",
        "lvl": "done",
        "entry": true,
        "exp": false,
        "past": false,
-       "hl": "무신사, 태국 센트럴 계열사와 독점 유통 계약…동남아 다섯 번째 진출",
-       "url": "https://www.socialvalue.kr/news/view/1065592175821950"
+       "hl": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외 ...",
+       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=397683"
       }
      ],
-     "n_done": 13,
-     "n_plan": 2,
+     "n_done": 1,
+     "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.11",
@@ -233,70 +307,6 @@
      "date": "2026.11",
      "base": true,
      "note": "일본 법인 운영",
-     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
-     "key": true
-    },
-    {
-     "region": "중국",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "무신사는 지난해 12월 중국 상하이에 첫 오프라인 매장 2곳을 열며 해외 시장에 진출했다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "무신사 “매장 100개 시대”…외국인 주문이 절반 넘었다",
-       "url": "https://biz.heraldcorp.com/article/10929961?ref=naver"
-      },
-      {
-       "date": "2026.11",
-       "text": "무신사 스탠다드는 중국과 일본 등 해외시장에서 국내에 출시한 상품을 중심으로 판매하고 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "유니클로처럼 유명 디자이너 영입한 무신사…가격도 달라질까",
-       "url": "https://economist.co.kr/article/view/ecn202611060044"
-      },
-      {
-       "date": "2026.11",
-       "text": "무신사, 中 선전 매장 2곳 동시 개점···첫 주말 4만명 몰려",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": true,
-       "hl": "무신사, 中 선전 매장 2곳 동시 개점···첫 주말 4만명 몰려",
-       "url": "https://www.smartbizn.com/news/articleView.html?idxno=158192"
-      },
-      {
-       "date": "2026.11",
-       "text": "지난해 12월 중국 상하이에 첫 매장 2곳을 열며 해외 오프라인 시장에 진출한 뒤 상하이, 항저우에 이어 지난달 31일 선전까지 5개를 더 열었다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "무신사 매장 찾은 사람만 1억명…5년 만에 100호점 열었다",
-       "url": "https://www.mt.co.kr/living/2026/11/09/2026110916115223630"
-      },
-      {
-       "date": "2026.11",
-       "text": "무신사는 지난해 12월 중국 상하이에 첫 매장 2곳을 열었으며, 올해 상하이와 항저우에 이어 선전까지 진출해 해외 매장을 7곳으로 늘렸다",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": true,
-       "hl": "무신사, 국내외 매장 100곳 시대…온·오프라인 '거침없는' 확장",
-       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=285639"
-      }
-     ],
-     "n_done": 10,
-     "n_plan": 1,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.11",
-     "base": true,
-     "note": "중국(상하이) 법인 운영",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
     },
@@ -1720,16 +1730,6 @@
      "region": "미국",
      "items": [
       {
-       "date": "2026.11",
-       "text": "2019년 설립된 아누아는 어성초 77% 수딩 토너와 어성초 포어 컨트롤 클렌징 오일, PDRN 세럼 등을 전개하며, 회사 측에 따르면 북미·유럽·중동 등 16…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "아누아, 수지와 표현한 '노르딕 멜로'",
-       "url": "http://www.ktnews.com/news/articleView.html?idxno=150184"
-      },
-      {
        "date": "2026.10",
        "text": "프롬랩스는 미국 아마존에 이어 북미 세포라 1200여개 매장에 입점하며 해외 매출",
        "lvl": "done",
@@ -1750,11 +1750,11 @@
        "url": "https://www.venturesquare.net/1120938/"
       }
      ],
-     "n_done": 3,
+     "n_done": 2,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.11",
+     "date": "2026.10",
      "base": true,
      "note": "미국 법인(Anua Inc.) 보유, 핵심 인력은 한국 상주",
      "src": "https://thefounders.careers/home-brand",
@@ -1764,16 +1764,6 @@
      "region": "유럽",
      "items": [
       {
-       "date": "2026.11",
-       "text": "2019년 설립된 아누아는 어성초 77% 수딩 토너와 어성초 포어 컨트롤 클렌징 오일, PDRN 세럼 등을 전개하며, 회사 측에 따르면 북미·유럽·중동 등 16…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "아누아, 수지와 표현한 '노르딕 멜로'",
-       "url": "http://www.ktnews.com/news/articleView.html?idxno=150184"
-      },
-      {
        "date": "2026.08",
        "text": "아누아, 글로벌 면세 하이네만 입점…유럽·중동 영토 넓힌다",
        "lvl": "done",
@@ -1784,11 +1774,11 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=105333"
       }
      ],
-     "n_done": 2,
+     "n_done": 1,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.11",
+     "date": "2026.08",
      "base": true,
      "note": "아누아 유럽 판매(글로벌 세일즈 채용 기사 기준)",
      "src": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2457904",
@@ -1798,16 +1788,6 @@
      "region": "중동",
      "items": [
       {
-       "date": "2026.11",
-       "text": "2019년 설립된 아누아는 어성초 77% 수딩 토너와 어성초 포어 컨트롤 클렌징 오일, PDRN 세럼 등을 전개하며, 회사 측에 따르면 북미·유럽·중동 등 16…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "아누아, 수지와 표현한 '노르딕 멜로'",
-       "url": "http://www.ktnews.com/news/articleView.html?idxno=150184"
-      },
-      {
        "date": "2026.08",
        "text": "아누아, 글로벌 면세 하이네만 입점…유럽·중동 영토 넓힌다",
        "lvl": "done",
@@ -1818,12 +1798,12 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=105333"
       }
      ],
-     "n_done": 2,
+     "n_done": 1,
      "n_plan": 0,
      "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.11",
-     "key": false
+     "tag": "new",
+     "date": "2026.08",
+     "key": true
     }
    ],
    "investors": [],
@@ -2288,7 +2268,7 @@
       }
      ],
      "n_done": 7,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.11",
@@ -2371,6 +2351,16 @@
      "region": "일본",
      "items": [
       {
+       "date": "2026.12",
+       "text": "특히 2021년 인수한 마뗑킴은 국내 오프라인 매장을 확대하고 일본과 대만, 홍콩, 베트남 등 해외에도 진출하며 매출액 1000억원대 브랜드로 성장했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": true,
+       "hl": "하고하우스 품은 마뗑킴, 브랜드 확장 넘어 경영 효율화",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=03650646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
        "date": "2026.11",
        "text": "이날 파르코는 한국 대표 패션 브랜드 '마뗑킴' 매장(일본 5호점) 개점으로 북적였다",
        "lvl": "done",
@@ -2409,52 +2399,28 @@
        "past": false,
        "hl": "유럽·중동까지…'K패션 신화' 쓰는 하고하우스",
        "url": "https://www.hankyung.com/article/2025121425741"
-      },
-      {
-       "date": "2026.10",
-       "text": "모모와 리노가 착용한 ‘와플 텍스처 후디 니트 집업’은 일본 유통 채널에서 발매 1주일 만에 준비 수량이 완판됐다",
-       "lvl": "plan",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "마뗑킴, 2026년 앰버서더 마케팅 집행…‘와플 니트 집업’ 일본서 완판",
-       "url": "http://www.segyebiz.com/newsView/20261029518563?OutUrl=naver"
       }
      ],
-     "n_done": 4,
+     "n_done": 5,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
-     "date": "2026.11",
-     "key": true
-    },
-    {
-     "region": "중국",
-     "items": [
-      {
-       "date": "2026.10",
-       "text": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
-       "url": "https://www.mk.co.kr/article/12187401"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.10",
-     "base": true,
-     "note": "중화권 미스토홀딩스 협업 기반 중국 현지 총판 진출",
-     "src": "https://www.thebell.co.kr/front/newsview.asp?key=202610151333018840108185",
+     "date": "2026.12",
      "key": true
     },
     {
      "region": "동남아",
      "items": [
+      {
+       "date": "2026.12",
+       "text": "특히 2021년 인수한 마뗑킴은 국내 오프라인 매장을 확대하고 일본과 대만, 홍콩, 베트남 등 해외에도 진출하며 매출액 1000억원대 브랜드로 성장했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": true,
+       "hl": "하고하우스 품은 마뗑킴, 브랜드 확장 넘어 경영 효율화",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=03650646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
       {
        "date": "2026.10",
        "text": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
@@ -2486,11 +2452,11 @@
        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610151333018840108185"
       }
      ],
-     "n_done": 3,
+     "n_done": 4,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.10",
+     "date": "2026.12",
      "base": true,
      "note": "태국 센트럴리테일 현지 유통 파트너 확보, 베트남 하노이 롯데몰도 센트럴그룹이 유통",
      "src": "https://www.thebell.co.kr/front/newsview.asp?key=202610151333018840108185",
@@ -2499,6 +2465,16 @@
     {
      "region": "대만",
      "items": [
+      {
+       "date": "2026.12",
+       "text": "특히 2021년 인수한 마뗑킴은 국내 오프라인 매장을 확대하고 일본과 대만, 홍콩, 베트남 등 해외에도 진출하며 매출액 1000억원대 브랜드로 성장했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": true,
+       "hl": "하고하우스 품은 마뗑킴, 브랜드 확장 넘어 경영 효율화",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=03650646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
       {
        "date": "2026.08",
        "text": "마뗑킴은 2024년 10월 홍콩을 시작으로 대만·마카오에 진출한 데 이어",
@@ -2540,16 +2516,50 @@
        "url": "https://sports.khan.co.kr/article/202606110544003?pt=nv"
       }
      ],
-     "n_done": 2,
+     "n_done": 3,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
-     "date": "2026.09",
+     "date": "2026.12",
+     "key": true
+    },
+    {
+     "region": "중국",
+     "items": [
+      {
+       "date": "2026.10",
+       "text": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
+       "url": "https://www.mk.co.kr/article/12187401"
+      }
+     ],
+     "n_done": 1,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.10",
+     "base": true,
+     "note": "중화권 미스토홀딩스 협업 기반 중국 현지 총판 진출",
+     "src": "https://www.thebell.co.kr/front/newsview.asp?key=202610151333018840108185",
      "key": true
     },
     {
      "region": "홍콩",
      "items": [
+      {
+       "date": "2026.12",
+       "text": "특히 2021년 인수한 마뗑킴은 국내 오프라인 매장을 확대하고 일본과 대만, 홍콩, 베트남 등 해외에도 진출하며 매출액 1000억원대 브랜드로 성장했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": true,
+       "hl": "하고하우스 품은 마뗑킴, 브랜드 확장 넘어 경영 효율화",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=03650646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
       {
        "date": "2026.08",
        "text": "마뗑킴은 2024년 10월 홍콩을 시작으로 대만·마카오에 진출한 데 이어",
@@ -2561,11 +2571,11 @@
        "url": "https://www.news1.kr/industry/distribution/6269315"
       }
      ],
-     "n_done": 1,
+     "n_done": 2,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.08",
+     "date": "2026.12",
      "key": false
     },
     {
@@ -2868,5 +2878,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-01T21:19:37 KST"
+ "_updated": "2026-12-02T01:02:02 KST"
 }
