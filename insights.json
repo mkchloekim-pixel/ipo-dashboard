@@ -195,58 +195,6 @@
      "key": true
     },
     {
-     "region": "홍콩",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외 ...",
-       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=397683"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "new",
-     "date": "2026.11",
-     "key": true
-    },
-    {
-     "region": "미국",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "무신사가 일본, 미국, 태국 등 해외 13개 지역에서 직접 판매하는 무신사 글로벌 스토어도 올해 3분기 거래액이 전년 동기보다 145.1% 늘어난 것으로 집계됐다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 3분기 누적 수출액 작년比 4.9배 '급증'…역대 최대",
-       "url": "https://www.slist.kr/news/articleView.html?idxno=785405"
-      },
-      {
-       "date": "2026.11",
-       "text": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로...",
-       "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203808"
-      }
-     ],
-     "n_done": 2,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "new",
-     "date": "2026.11",
-     "key": true
-    },
-    {
      "region": "일본",
      "items": [
       {
@@ -301,13 +249,65 @@
       }
      ],
      "n_done": 6,
-     "n_plan": 0,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.11",
      "base": true,
      "note": "일본 법인 운영",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
+     "key": true
+    },
+    {
+     "region": "홍콩",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외 ...",
+       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=397683"
+      }
+     ],
+     "n_done": 1,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.11",
+     "key": true
+    },
+    {
+     "region": "미국",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "무신사가 일본, 미국, 태국 등 해외 13개 지역에서 직접 판매하는 무신사 글로벌 스토어도 올해 3분기 거래액이 전년 동기보다 145.1% 늘어난 것으로 집계됐다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 3분기 누적 수출액 작년比 4.9배 '급증'…역대 최대",
+       "url": "https://www.slist.kr/news/articleView.html?idxno=785405"
+      },
+      {
+       "date": "2026.11",
+       "text": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로...",
+       "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203808"
+      }
+     ],
+     "n_done": 2,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.11",
      "key": true
     },
     {
@@ -619,6 +619,195 @@
    },
    "global": [
     {
+     "region": "미국",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "url": "https://www.hankyung.com/article/2026120255051"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
+       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
+      },
+      {
+       "date": "2026.11",
+       "text": "미국에서 선스크린이 일반의약품 규제 체계의 적용을 받는 가운데 스킨1004는 미국 OTC 관련 등록 절차가 완료된 제품을 현지 시장에 선보이고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "스킨1004, 글로벌 판매 성과 '쑥'...실리콘투, 뉴욕 'K-뷰티' 팝업",
+       "url": "https://www.slist.kr/news/articleView.html?idxno=779891"
+      },
+      {
+       "date": "2026.11",
+       "text": "티르티르는 미국 뷰티 편집숍 얼타뷰티(Ulta Beauty)의 730여 개 매장에 입점했으며, 로스앤젤레스와 두바이 등에서 팝업스토어와 옥외광고를 활용한 마케팅…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "티르티르, 프리미엄 브랜드 대상 쿠션·베이스 메이크업 부문 수상",
+       "url": "http://www.beyondpost.co.kr/view.php?ud=20261103150100579546a9e4dd7f_30"
+      },
+      {
+       "date": "2026.11",
+       "text": "구다이글로벌의 글로벌 한방 스킨케어 브랜드 '조선미녀(Beauty of Joseon)'가 선케어를 넘어 클렌징까지 포트폴리오를 성공적으로 다각화하며 북미시장 내…",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌 '조선미녀', 오일 클렌징 경쟁력 입증",
+       "url": "https://www.econovill.com/news/articleView.html?idxno=756767"
+      }
+     ],
+     "n_done": 9,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "미국 법인(구다이글로벌 USA) 유통 거점",
+     "src": "https://www.goodai-global.com/ko",
+     "key": true
+    },
+    {
+     "region": "일본",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "url": "https://www.hankyung.com/article/2026120255051"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
+       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
+      },
+      {
+       "date": "2026.11",
+       "text": "스킨1004는 2022년 일본에 본격 진출해 버라이어티숍과 드럭스토어",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": true,
+       "hl": "구다이글로벌 스킨1004, 도쿄 시부야 '핫플' 목욕탕 점령…'센텔라노유...",
+       "url": "https://www.theguru.co.kr/news/article.html?no=109464"
+      },
+      {
+       "date": "2026.11",
+       "text": "티르티르, 일본 도쿄서 체험형 팝업 운영…사전 예약 하루 만에 마감",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "티르티르, 일본 도쿄서 체험형 팝업 운영…사전 예약 하루 만에 마감",
+       "url": "https://www.m-i.kr/news/articleView.html?idxno=2017007"
+      },
+      {
+       "date": "2026.11",
+       "text": "티르티르, 일본서 '글램 스위트 오브 글로우' 팝업 운영",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "티르티르, 일본서 '글램 스위트 오브 글로우' 팝업 운영",
+       "url": "http://www.beyondpost.co.kr/view.php?ud=20261111091603775146a9e4dd7f_30"
+      }
+     ],
+     "n_done": 7,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "일본 법인(구다이글로벌 Japan) 유통 거점",
+     "src": "https://www.goodai-global.com/ko",
+     "key": true
+    },
+    {
+     "region": "호주",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "url": "https://www.hankyung.com/article/2026120255051"
+      },
+      {
+       "date": "2026.12",
+       "text": "대표 브랜드 조선미녀는 9월 호주 대형 슈퍼마켓 체인 콜스에 입점해 현지 850여개 매장에서 인삼 클렌징오일과 에센스워터 등을 선보였다",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "에이피알·구다이글로벌, 호주에 나란히 법인…K뷰티 현지 영업 강화",
+       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002452"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": true,
+       "hl": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
+       "url": "https://www.asiatime.co.kr/article/20261202500402"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌의 대표 브랜드 조선미녀는 현재 호주 대형 유통체인 '콜스'의 850여 개 매장에 입점해 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 호주 유통·마케팅 확대",
+       "url": "https://www.mk.co.kr/article/12224169"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
+       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
+      }
+     ],
+     "n_done": 5,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "expand",
+     "date": "2026.12",
+     "key": true
+    },
+    {
      "region": "유럽",
      "items": [
       {
@@ -752,70 +941,6 @@
      "key": true
     },
     {
-     "region": "미국",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "미국에서 선스크린이 일반의약품 규제 체계의 적용을 받는 가운데 스킨1004는 미국 OTC 관련 등록 절차가 완료된 제품을 현지 시장에 선보이고 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "스킨1004, 글로벌 판매 성과 '쑥'...실리콘투, 뉴욕 'K-뷰티' 팝업",
-       "url": "https://www.slist.kr/news/articleView.html?idxno=779891"
-      },
-      {
-       "date": "2026.11",
-       "text": "티르티르는 미국 뷰티 편집숍 얼타뷰티(Ulta Beauty)의 730여 개 매장에 입점했으며, 로스앤젤레스와 두바이 등에서 팝업스토어와 옥외광고를 활용한 마케팅…",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "티르티르, 프리미엄 브랜드 대상 쿠션·베이스 메이크업 부문 수상",
-       "url": "http://www.beyondpost.co.kr/view.php?ud=20261103150100579546a9e4dd7f_30"
-      },
-      {
-       "date": "2026.11",
-       "text": "구다이글로벌의 글로벌 한방 스킨케어 브랜드 '조선미녀(Beauty of Joseon)'가 선케어를 넘어 클렌징까지 포트폴리오를 성공적으로 다각화하며 북미시장 내…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌 '조선미녀', 오일 클렌징 경쟁력 입증",
-       "url": "https://www.econovill.com/news/articleView.html?idxno=756767"
-      },
-      {
-       "date": "2026.11",
-       "text": "K뷰티의 해외 진출 무대가 미국과 일본, 동남아시아를 넘어 남미로 넓어지고 있다",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "[미르의 알기쉬운 비즈니스]K뷰티, 남미 시장은 누가 뚫었나…스킨1004부...",
-       "url": "https://www.mediapen.com/news/view/1137218"
-      },
-      {
-       "date": "2026.11",
-       "text": "2019년 자체 브랜드 ‘조선미녀’로 출발한 구다이글로벌은 북미 등 글로벌 시장에서 흥행을 거둔 뒤",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": true,
-       "hl": "'조선미녀' 구다이글로벌, 코스피 상장 도전장",
-       "url": "https://www.hankyung.com/article/2026111359051"
-      }
-     ],
-     "n_done": 7,
-     "n_plan": 1,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.11",
-     "base": true,
-     "note": "미국 법인(구다이글로벌 USA) 유통 거점",
-     "src": "https://www.goodai-global.com/ko",
-     "key": true
-    },
-    {
      "region": "중앙아시아·러시아",
      "items": [
       {
@@ -864,70 +989,6 @@
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.11",
-     "key": true
-    },
-    {
-     "region": "일본",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "스킨1004는 2022년 일본에 본격 진출해 버라이어티숍과 드럭스토어",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": true,
-       "hl": "구다이글로벌 스킨1004, 도쿄 시부야 '핫플' 목욕탕 점령…'센텔라노유...",
-       "url": "https://www.theguru.co.kr/news/article.html?no=109464"
-      },
-      {
-       "date": "2026.11",
-       "text": "티르티르, 일본 도쿄서 체험형 팝업 운영…사전 예약 하루 만에 마감",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "티르티르, 일본 도쿄서 체험형 팝업 운영…사전 예약 하루 만에 마감",
-       "url": "https://www.m-i.kr/news/articleView.html?idxno=2017007"
-      },
-      {
-       "date": "2026.11",
-       "text": "티르티르, 일본서 '글램 스위트 오브 글로우' 팝업 운영",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "티르티르, 일본서 '글램 스위트 오브 글로우' 팝업 운영",
-       "url": "http://www.beyondpost.co.kr/view.php?ud=20261111091603775146a9e4dd7f_30"
-      },
-      {
-       "date": "2026.11",
-       "text": "K뷰티의 해외 진출 무대가 미국과 일본, 동남아시아를 넘어 남미로 넓어지고 있다",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "[미르의 알기쉬운 비즈니스]K뷰티, 남미 시장은 누가 뚫었나…스킨1004부...",
-       "url": "https://www.mediapen.com/news/view/1137218"
-      },
-      {
-       "date": "2026.11",
-       "text": "올해 미국 화장품 유통사 한성USA를 인수해 구다이글로벌USA를 출범시켰고 일본에서도 현지 법인을 통해",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "\"조선미녀 벌써 팔렸어요?\" 진열장 텅텅...해외 곳곳 품절사태",
-       "url": "https://www.mt.co.kr/living/2026/11/03/2026103014392826198"
-      }
-     ],
-     "n_done": 5,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.11",
-     "base": true,
-     "note": "일본 법인(구다이글로벌 Japan) 유통 거점",
-     "src": "https://www.goodai-global.com/ko",
      "key": true
     },
     {
@@ -2878,5 +2939,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-02T04:53:28 KST"
+ "_updated": "2026-12-03T03:35:30 KST"
 }
