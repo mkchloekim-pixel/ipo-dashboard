@@ -123,8 +123,49 @@
        "url": "https://biz.sbs.co.kr/article_hub/20000346278?division=NAVER"
       }
      ],
-     "n_done": 14,
+     "n_done": 12,
      "n_plan": 3,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
+     "region": "미국",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
+      },
+      {
+       "date": "2026.12",
+       "text": "일본과 미국의 뷰티 거래액은 각각 약 4.4배, 4.5배로 증가했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "무신사 뷰티, 해외 고객 거래액 3배…홍대·성수점 거래액 3분의 2가 외...",
+       "url": "https://www.newsinside.kr/news/articleView.html?idxno=5062457"
+      },
+      {
+       "date": "2026.12",
+       "text": "지역별로는 일본과 미국의 뷰티 거래액이 각각 전년 동기의 약 4.4배, 4.5배를 기록하며 성장을 견인했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "무신사 뷰티, 인디 브랜드 앞세워 공략…외국인 거래액 3배↑",
+       "url": "https://www.socialvalue.kr/news/view/1065598557244704"
+      }
+     ],
+     "n_done": 8,
+     "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -142,6 +183,16 @@
        "past": false,
        "hl": "플랫폼 수수료 추격하는 PB…무신사의 달라진 성장 공식",
        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430475"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
       },
       {
        "date": "2026.11",
@@ -162,26 +213,6 @@
        "past": false,
        "hl": "유니클로처럼 유명 디자이너 영입한 무신사…가격도 달라질까",
        "url": "https://economist.co.kr/article/view/ecn202611060044"
-      },
-      {
-       "date": "2026.11",
-       "text": "무신사, 中 선전 매장 2곳 동시 개점···첫 주말 4만명 몰려",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": true,
-       "hl": "무신사, 中 선전 매장 2곳 동시 개점···첫 주말 4만명 몰려",
-       "url": "https://www.smartbizn.com/news/articleView.html?idxno=158192"
-      },
-      {
-       "date": "2026.11",
-       "text": "지난해 12월 중국 상하이에 첫 매장 2곳을 열며 해외 오프라인 시장에 진출한 뒤 상하이, 항저우에 이어 지난달 31일 선전까지 5개를 더 열었다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "무신사 매장 찾은 사람만 1억명…5년 만에 100호점 열었다",
-       "url": "https://www.mt.co.kr/living/2026/11/09/2026110916115223630"
       }
      ],
      "n_done": 10,
@@ -198,61 +229,51 @@
      "region": "일본",
      "items": [
       {
-       "date": "2026.11",
-       "text": "무신사 글로벌 스토어의 일본 지역 거래액이 2024년 대비 약 4배로 늘어난 가운데 겨울 코트 컬렉션을 앞세워 브랜드",
+       "date": "2026.12",
+       "text": "무센트, 일리고 등 무신사 글로벌 스토어의 일본 판매 상위 10개 브랜드 중 7개와 유망 신진 브랜드 5개, 코트라 해외진출 지원사업으로 선발한 24개 중소 브…",
        "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": true,
-       "hl": "무신사 스탠다드, 日 카토 준코와 손잡고 현지 공략",
-       "url": "http://www.ktnews.com/news/articleView.html?idxno=150006"
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 도쿄 시부야서 98개 K-패션·뷰티 브랜드 연말 총결산 팝업",
+       "url": "https://www.mydaily.co.kr/page/view/2026120216360813989"
       },
       {
-       "date": "2026.11",
-       "text": "무신사 스탠다드는 오는 23일까지 국내 무신사 온라인 스토어와 무신사 스탠다드 오프라인 매장에서 주요 제품을 선보이고, 일본에서는 다음 달 9일까지 무신사 글로…",
+       "date": "2026.12",
+       "text": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
        "lvl": "done",
        "entry": false,
        "exp": false,
        "past": false,
-       "hl": "무신사 스탠다드, 日 인플루언서와 캠페인…\"고객과 접점 강화\"",
-       "url": "https://www.yna.co.kr/view/AKR20261109072800030?input=1195m"
+       "hl": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
+       "url": "https://www.ajunews.com/view/20261202140454311"
       },
       {
-       "date": "2026.11",
-       "text": "무신사 스탠다드는 중국과 일본 등 해외시장에서 국내에 출시한 상품을 중심으로 판매하고 있다",
+       "date": "2026.12",
+       "text": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
        "lvl": "done",
        "entry": false,
        "exp": false,
        "past": false,
-       "hl": "유니클로처럼 유명 디자이너 영입한 무신사…가격도 달라질까",
-       "url": "https://economist.co.kr/article/view/ecn202611060044"
+       "hl": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
+       "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
       },
       {
-       "date": "2026.11",
-       "text": "무신사 스탠다드, 日 현지 MZ 공략 속도…거래액 연평균 100%↑",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "무신사 스탠다드, 日 현지 MZ 공략 속도…거래액 연평균 100%↑",
-       "url": "https://www.newsis.com/view/NISX20261109_0003859715"
-      },
-      {
-       "date": "2026.11",
-       "text": "무신사, 첫 오프라인 5년 만에 100곳 시대…일본 거래액도 3년 새 4배로",
+       "date": "2026.12",
+       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
        "lvl": "done",
        "entry": false,
        "exp": false,
        "past": false,
-       "hl": "무신사, 첫 오프라인 5년 만에 100곳 시대…일본 거래액도 3년 새 4배로",
-       "url": "https://www.news1.kr/industry/distribution/6347120"
+       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
       }
      ],
-     "n_done": 6,
-     "n_plan": 1,
+     "n_done": 16,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.11",
+     "date": "2026.12",
      "base": true,
      "note": "일본 법인 운영",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
@@ -273,37 +294,6 @@
       }
      ],
      "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "new",
-     "date": "2026.11",
-     "key": true
-    },
-    {
-     "region": "미국",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "무신사가 일본, 미국, 태국 등 해외 13개 지역에서 직접 판매하는 무신사 글로벌 스토어도 올해 3분기 거래액이 전년 동기보다 145.1% 늘어난 것으로 집계됐다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 3분기 누적 수출액 작년比 4.9배 '급증'…역대 최대",
-       "url": "https://www.slist.kr/news/articleView.html?idxno=785405"
-      },
-      {
-       "date": "2026.11",
-       "text": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "[유통 레이더] bhc·무신사, 미국·필리핀 매장 출점... 현지화 전략으로...",
-       "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203808"
-      }
-     ],
-     "n_done": 2,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
@@ -619,6 +609,67 @@
    },
    "global": [
     {
+     "region": "호주",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "url": "https://www.hankyung.com/article/2026120255051"
+      },
+      {
+       "date": "2026.12",
+       "text": "대표 브랜드 조선미녀는 9월 호주 대형 슈퍼마켓 체인 콜스에 입점해 현지 850여개 매장에서 인삼 클렌징오일과 에센스워터 등을 선보였다",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "에이피알·구다이글로벌, 호주에 나란히 법인…K뷰티 현지 영업 강화",
+       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002452"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
+       "url": "https://www.asiatime.co.kr/article/20261202500402"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌의 대표 브랜드 조선미녀는 현재 호주 대형 유통체인 '콜스'의 850여 개 매장에 입점해 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 호주 유통·마케팅 확대",
+       "url": "https://www.mk.co.kr/article/12224169"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
+       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
+      }
+     ],
+     "n_done": 14,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
      "region": "미국",
      "items": [
       {
@@ -642,6 +693,26 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       },
       {
+       "date": "2026.12",
+       "text": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
+       "url": "https://news.tf.co.kr/read/economy/2395848.htm"
+      },
+      {
+       "date": "2026.12",
+       "text": "해외에서는 일본과 미국에 현지 법인을 마련해 글로벌 유통 체계를 강화하고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 호주 법인 설립…\"유통 체계 강화\"",
+       "url": "https://www.mt.co.kr/living/2026/12/03/2026120209230677630"
+      },
+      {
        "date": "2026.11",
        "text": "미국에서 선스크린이 일반의약품 규제 체계의 적용을 받는 가운데 스킨1004는 미국 OTC 관련 등록 절차가 완료된 제품을 현지 시장에 선보이고 있다",
        "lvl": "done",
@@ -650,26 +721,6 @@
        "past": false,
        "hl": "스킨1004, 글로벌 판매 성과 '쑥'...실리콘투, 뉴욕 'K-뷰티' 팝업",
        "url": "https://www.slist.kr/news/articleView.html?idxno=779891"
-      },
-      {
-       "date": "2026.11",
-       "text": "티르티르는 미국 뷰티 편집숍 얼타뷰티(Ulta Beauty)의 730여 개 매장에 입점했으며, 로스앤젤레스와 두바이 등에서 팝업스토어와 옥외광고를 활용한 마케팅…",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "티르티르, 프리미엄 브랜드 대상 쿠션·베이스 메이크업 부문 수상",
-       "url": "http://www.beyondpost.co.kr/view.php?ud=20261103150100579546a9e4dd7f_30"
-      },
-      {
-       "date": "2026.11",
-       "text": "구다이글로벌의 글로벌 한방 스킨케어 브랜드 '조선미녀(Beauty of Joseon)'가 선케어를 넘어 클렌징까지 포트폴리오를 성공적으로 다각화하며 북미시장 내…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌 '조선미녀', 오일 클렌징 경쟁력 입증",
-       "url": "https://www.econovill.com/news/articleView.html?idxno=756767"
       }
      ],
      "n_done": 9,
@@ -706,6 +757,26 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       },
       {
+       "date": "2026.12",
+       "text": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
+       "url": "https://news.tf.co.kr/read/economy/2395848.htm"
+      },
+      {
+       "date": "2026.12",
+       "text": "해외에서는 일본과 미국에 현지 법인을 마련해 글로벌 유통 체계를 강화하고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 호주 법인 설립…\"유통 체계 강화\"",
+       "url": "https://www.mt.co.kr/living/2026/12/03/2026120209230677630"
+      },
+      {
        "date": "2026.11",
        "text": "스킨1004는 2022년 일본에 본격 진출해 버라이어티숍과 드럭스토어",
        "lvl": "done",
@@ -714,29 +785,9 @@
        "past": true,
        "hl": "구다이글로벌 스킨1004, 도쿄 시부야 '핫플' 목욕탕 점령…'센텔라노유...",
        "url": "https://www.theguru.co.kr/news/article.html?no=109464"
-      },
-      {
-       "date": "2026.11",
-       "text": "티르티르, 일본 도쿄서 체험형 팝업 운영…사전 예약 하루 만에 마감",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "티르티르, 일본 도쿄서 체험형 팝업 운영…사전 예약 하루 만에 마감",
-       "url": "https://www.m-i.kr/news/articleView.html?idxno=2017007"
-      },
-      {
-       "date": "2026.11",
-       "text": "티르티르, 일본서 '글램 스위트 오브 글로우' 팝업 운영",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "티르티르, 일본서 '글램 스위트 오브 글로우' 팝업 운영",
-       "url": "http://www.beyondpost.co.kr/view.php?ud=20261111091603775146a9e4dd7f_30"
       }
      ],
-     "n_done": 7,
+     "n_done": 8,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -744,67 +795,6 @@
      "base": true,
      "note": "일본 법인(구다이글로벌 Japan) 유통 거점",
      "src": "https://www.goodai-global.com/ko",
-     "key": true
-    },
-    {
-     "region": "호주",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
-       "url": "https://www.hankyung.com/article/2026120255051"
-      },
-      {
-       "date": "2026.12",
-       "text": "대표 브랜드 조선미녀는 9월 호주 대형 슈퍼마켓 체인 콜스에 입점해 현지 850여개 매장에서 인삼 클렌징오일과 에센스워터 등을 선보였다",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "에이피알·구다이글로벌, 호주에 나란히 법인…K뷰티 현지 영업 강화",
-       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002452"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": true,
-       "hl": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
-       "url": "https://www.asiatime.co.kr/article/20261202500402"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌의 대표 브랜드 조선미녀는 현재 호주 대형 유통체인 '콜스'의 850여 개 매장에 입점해 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 호주 유통·마케팅 확대",
-       "url": "https://www.mk.co.kr/article/12224169"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
-       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
-      }
-     ],
-     "n_done": 5,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "expand",
-     "date": "2026.12",
      "key": true
     },
     {
@@ -1046,7 +1036,7 @@
       }
      ],
      "n_done": 3,
-     "n_plan": 3,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.11",
@@ -1921,6 +1911,16 @@
        "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=264581"
       },
       {
+       "date": "2026.09",
+       "text": "성분에디터는 현재 유럽 15개국 약 980개 매장에서 판매되고 있으며, 회사는 연말까지 유럽 내 판매처를 2500개 이상으로 늘릴 계획이다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "올리브인터내셔널, 3분기 누적 매출 2400억원…미·일·한 유통 확대",
+       "url": "http://www.ktnews.com/news/articleView.html?idxno=148944"
+      },
+      {
        "date": "2025.12",
        "text": "올리브인터내셔널 이진호 대표는 \"성분에디터 등 뷰티 브랜드가 고함량 성분에 확실한 효과로 북미와 유럽, 일본 등 해외 시장에서 수요가 활발하다\"며 \"지난해 매출…",
        "lvl": "done",
@@ -1941,7 +1941,7 @@
        "url": "https://www.fnnews.com/news/202610300852568212"
       }
      ],
-     "n_done": 2,
+     "n_done": 3,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -2308,6 +2308,16 @@
        "url": "https://view.asiae.co.kr/article/2026110408585096180"
       },
       {
+       "date": "2026.11",
+       "text": "특히 중국 시장에서는 기존 라이선스 중심의 유통 구조를 현지 법인 기반의 직진출 체제로 바꾸고 있으며, 오는 2027년 초 상하이 안푸루(安福路) 거리에 마르디…",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "피스피스스튜디오 '마르디 메크르디', 태국 방콕 정규 매장 등 아시아 ...",
+       "url": "https://www.the-stock.kr/news/articleView.html?idxno=33717"
+      },
+      {
        "date": "2026.10",
        "text": "피스피스스튜디오는 올해 상반기 중국 현지 법인을 설립한 뒤 지난 6월 직진출 온라인 판매 첫날에도 약",
        "lvl": "done",
@@ -2316,20 +2326,10 @@
        "past": false,
        "hl": "피스피스스튜디오, 중국 광군제 흥행...\"첫날 마르디 메크르디 판매 15억...",
        "url": "http://www.paxetv.com/news/articleView.html?idxno=285254"
-      },
-      {
-       "date": "2026.10",
-       "text": "피스피스스튜디오는 올해 상반기 중국 현지에 마르디메크르디 법인을 설립하고, 지난 6월 중국 직진출 공식 온라인 판매 첫날 약 6억 원의 판매액을 기록하기도 했다",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "마르디메크르디, 中 광군제 사전 판촉 첫날 판매액 15억 넘",
-       "url": "https://www.fashionbiz.co.kr/article/230600"
       }
      ],
-     "n_done": 7,
-     "n_plan": 1,
+     "n_done": 8,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.11",
@@ -2939,5 +2939,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-03T03:35:30 KST"
+ "_updated": "2026-12-03T06:32:45 KST"
 }
