@@ -216,7 +216,7 @@
       }
      ],
      "n_done": 11,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -662,7 +662,7 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 14,
+     "n_done": 15,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "new",
@@ -2409,6 +2409,61 @@
    },
    "global": [
     {
+     "region": "중국",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "2026년 결산 베스트오브베스트★마뗑킴★",
+       "url": "http://www.ktnews.com/news/articleView.html?idxno=150615"
+      },
+      {
+       "date": "2026.10",
+       "text": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
+       "url": "https://www.mk.co.kr/article/12187401"
+      }
+     ],
+     "n_done": 2,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "중화권 미스토홀딩스 협업 기반 중국 현지 총판 진출",
+     "src": "https://www.thebell.co.kr/front/newsview.asp?key=202610151333018840108185",
+     "key": true
+    },
+    {
+     "region": "중앙아시아·러시아",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "2026년 결산 베스트오브베스트★마뗑킴★",
+       "url": "http://www.ktnews.com/news/articleView.html?idxno=150615"
+      }
+     ],
+     "n_done": 1,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
      "region": "일본",
      "items": [
       {
@@ -2483,6 +2538,16 @@
        "url": "https://www.edaily.co.kr/News/Read?newsId=03650646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
       },
       {
+       "date": "2026.12",
+       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "2026년 결산 베스트오브베스트★마뗑킴★",
+       "url": "http://www.ktnews.com/news/articleView.html?idxno=150615"
+      },
+      {
        "date": "2026.10",
        "text": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
        "lvl": "done",
@@ -2513,7 +2578,7 @@
        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610151333018840108185"
       }
      ],
-     "n_done": 4,
+     "n_done": 5,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2582,30 +2647,6 @@
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
-     "key": true
-    },
-    {
-     "region": "중국",
-     "items": [
-      {
-       "date": "2026.10",
-       "text": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
-       "url": "https://www.mk.co.kr/article/12187401"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.10",
-     "base": true,
-     "note": "중화권 미스토홀딩스 협업 기반 중국 현지 총판 진출",
-     "src": "https://www.thebell.co.kr/front/newsview.asp?key=202610151333018840108185",
      "key": true
     },
     {
@@ -2939,5 +2980,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-03T07:03:20 KST"
+ "_updated": "2026-12-03T10:02:47 KST"
 }
