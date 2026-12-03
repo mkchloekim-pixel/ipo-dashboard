@@ -662,8 +662,59 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 15,
+     "n_done": 18,
      "n_plan": 1,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
+     "region": "유럽",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "코스알엑스·조선미녀·바닐라코, 프랑스 유통 공룡 '모노프릭스' 입점",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "코스알엑스·조선미녀·바닐라코, 프랑스 유통 공룡 '모노프릭스' 입점",
+       "url": "https://www.theguru.co.kr/news/article.html?no=110574"
+      },
+      {
+       "date": "2026.11",
+       "text": "구다이글로벌의 한방 스킨케어 브랜드 '조선미녀'가 영국 런던에서 진행한 카페 협업 행사에 5000명 넘는 방문객을 모았다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "조선미녀, 런던서 K뷰티 체험 행사···말차 음료로 제품 알려",
+       "url": "http://www.finomy.com/news/articleView.html?idxno=266976"
+      },
+      {
+       "date": "2026.11",
+       "text": "조선미녀는 현재 전 세계 170여개국에 제품을 수출하며 북미와 유럽을 비롯해 아시아, 중동, 중남미 등으로 판매 지역을 확대했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "[K뷰티 세계정복] '조선미녀' 타고 세계로…구다이글로벌, K뷰티 플랫폼...",
+       "url": "https://www.etnews.com/20261124000261"
+      },
+      {
+       "date": "2026.10",
+       "text": "◇영국 오프라인 유통망 확충, 현지법인 설립도 영국에서의 성장세는",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "[더벨]조선미녀, 아마존 빅딜서 영국 매출 4배…유럽 성장세 부각",
+       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610160932431560105545"
+      }
+     ],
+     "n_done": 4,
+     "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -713,17 +764,17 @@
        "url": "https://www.mt.co.kr/living/2026/12/03/2026120209230677630"
       },
       {
-       "date": "2026.11",
-       "text": "미국에서 선스크린이 일반의약품 규제 체계의 적용을 받는 가운데 스킨1004는 미국 OTC 관련 등록 절차가 완료된 제품을 현지 시장에 선보이고 있다",
+       "date": "2026.12",
+       "text": "구다이글로벌, 미국·일본 찍고 호주 현지 법인 설립...글로벌 유통망",
        "lvl": "done",
-       "entry": false,
+       "entry": true,
        "exp": false,
        "past": false,
-       "hl": "스킨1004, 글로벌 판매 성과 '쑥'...실리콘투, 뉴욕 'K-뷰티' 팝업",
-       "url": "https://www.slist.kr/news/articleView.html?idxno=779891"
+       "hl": "구다이글로벌, 미국·일본 찍고 호주 현지 법인 설립...글로벌 유통망 ...",
+       "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 7,
+     "n_done": 8,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -777,17 +828,17 @@
        "url": "https://www.mt.co.kr/living/2026/12/03/2026120209230677630"
       },
       {
-       "date": "2026.11",
-       "text": "스킨1004는 2022년 일본에 본격 진출해 버라이어티숍과 드럭스토어",
+       "date": "2026.12",
+       "text": "구다이글로벌, 미국·일본 찍고 호주 현지 법인 설립...글로벌 유통망",
        "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": true,
-       "hl": "구다이글로벌 스킨1004, 도쿄 시부야 '핫플' 목욕탕 점령…'센텔라노유...",
-       "url": "https://www.theguru.co.kr/news/article.html?no=109464"
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 미국·일본 찍고 호주 현지 법인 설립...글로벌 유통망 ...",
+       "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 6,
+     "n_done": 7,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -795,47 +846,6 @@
      "base": true,
      "note": "일본 법인(구다이글로벌 Japan) 유통 거점",
      "src": "https://www.goodai-global.com/ko",
-     "key": true
-    },
-    {
-     "region": "유럽",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "구다이글로벌의 한방 스킨케어 브랜드 '조선미녀'가 영국 런던에서 진행한 카페 협업 행사에 5000명 넘는 방문객을 모았다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "조선미녀, 런던서 K뷰티 체험 행사···말차 음료로 제품 알려",
-       "url": "http://www.finomy.com/news/articleView.html?idxno=266976"
-      },
-      {
-       "date": "2026.11",
-       "text": "조선미녀는 현재 전 세계 170여개국에 제품을 수출하며 북미와 유럽을 비롯해 아시아, 중동, 중남미 등으로 판매 지역을 확대했다",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "[K뷰티 세계정복] '조선미녀' 타고 세계로…구다이글로벌, K뷰티 플랫폼...",
-       "url": "https://www.etnews.com/20261124000261"
-      },
-      {
-       "date": "2026.10",
-       "text": "◇영국 오프라인 유통망 확충, 현지법인 설립도 영국에서의 성장세는",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "[더벨]조선미녀, 아마존 빅딜서 영국 매출 4배…유럽 성장세 부각",
-       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610160932431560105545"
-      }
-     ],
-     "n_done": 3,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "new",
-     "date": "2026.11",
      "key": true
     },
     {
@@ -2980,5 +2990,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-03T10:02:47 KST"
+ "_updated": "2026-12-04T07:20:57 KST"
 }
