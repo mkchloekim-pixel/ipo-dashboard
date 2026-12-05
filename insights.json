@@ -69,7 +69,7 @@
      "items": [
       {
        "date": "2026.12",
-       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도",
+       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도 추진한다",
        "lvl": "done",
        "entry": true,
        "exp": true,
@@ -118,8 +118,8 @@
        "url": "https://biz.sbs.co.kr/article_hub/20000346278?division=NAVER"
       }
      ],
-     "n_done": 10,
-     "n_plan": 2,
+     "n_done": 5,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -249,10 +249,20 @@
        "past": false,
        "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
+      },
+      {
+       "date": "2026.12",
+       "text": "그 결과 올해 1~10월 무신사 글로벌 스토어의 일본 거래액은 전년 동기 대비 약 2배 급증했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "中·日서 '130억 수업료' 낸 무신사…내년 도쿄 상설점서 승부수",
+       "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
      "n_done": 12,
-     "n_plan": 0,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -266,7 +276,7 @@
      "items": [
       {
        "date": "2026.12",
-       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도",
+       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도 추진한다",
        "lvl": "done",
        "entry": true,
        "exp": true,
@@ -305,7 +315,7 @@
        "url": "https://biz.heraldcorp.com/article/10929961?ref=naver"
       }
      ],
-     "n_done": 7,
+     "n_done": 5,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -648,6 +658,57 @@
    },
    "global": [
     {
+     "region": "유럽",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "코스알엑스·조선미녀·바닐라코, 프랑스 유통 공룡 '모노프릭스' 입점",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "코스알엑스·조선미녀·바닐라코, 프랑스 유통 공룡 '모노프릭스' 입점",
+       "url": "https://www.theguru.co.kr/news/article.html?no=110574"
+      },
+      {
+       "date": "2026.11",
+       "text": "구다이글로벌의 한방 스킨케어 브랜드 '조선미녀'가 영국 런던에서 진행한 카페 협업 행사에 5000명 넘는 방문객을 모았다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "조선미녀, 런던서 K뷰티 체험 행사···말차 음료로 제품 알려",
+       "url": "http://www.finomy.com/news/articleView.html?idxno=266976"
+      },
+      {
+       "date": "2026.11",
+       "text": "조선미녀는 현재 전 세계 170여개국에 제품을 수출하며 북미와 유럽을 비롯해 아시아, 중동, 중남미 등으로 판매 지역을 확대했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "[K뷰티 세계정복] '조선미녀' 타고 세계로…구다이글로벌, K뷰티 플랫폼...",
+       "url": "https://www.etnews.com/20261124000261"
+      },
+      {
+       "date": "2026.10",
+       "text": "◇영국 오프라인 유통망 확충, 현지법인 설립도 영국에서의 성장세는",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "[더벨]조선미녀, 아마존 빅딜서 영국 매출 4배…유럽 성장세 부각",
+       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610160932431560105545"
+      }
+     ],
+     "n_done": 4,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
      "region": "호주",
      "items": [
       {
@@ -701,61 +762,10 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 19,
+     "n_done": 20,
      "n_plan": 1,
      "level": "confirmed",
-     "tag": "new",
-     "date": "2026.12",
-     "key": true
-    },
-    {
-     "region": "유럽",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "코스알엑스·조선미녀·바닐라코, 프랑스 유통 공룡 '모노프릭스' 입점",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "코스알엑스·조선미녀·바닐라코, 프랑스 유통 공룡 '모노프릭스' 입점",
-       "url": "https://www.theguru.co.kr/news/article.html?no=110574"
-      },
-      {
-       "date": "2026.11",
-       "text": "구다이글로벌의 한방 스킨케어 브랜드 '조선미녀'가 영국 런던에서 진행한 카페 협업 행사에 5000명 넘는 방문객을 모았다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "조선미녀, 런던서 K뷰티 체험 행사···말차 음료로 제품 알려",
-       "url": "http://www.finomy.com/news/articleView.html?idxno=266976"
-      },
-      {
-       "date": "2026.11",
-       "text": "조선미녀는 현재 전 세계 170여개국에 제품을 수출하며 북미와 유럽을 비롯해 아시아, 중동, 중남미 등으로 판매 지역을 확대했다",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "[K뷰티 세계정복] '조선미녀' 타고 세계로…구다이글로벌, K뷰티 플랫폼...",
-       "url": "https://www.etnews.com/20261124000261"
-      },
-      {
-       "date": "2026.10",
-       "text": "◇영국 오프라인 유통망 확충, 현지법인 설립도 영국에서의 성장세는",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "[더벨]조선미녀, 아마존 빅딜서 영국 매출 4배…유럽 성장세 부각",
-       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610160932431560105545"
-      }
-     ],
-     "n_done": 4,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "new",
+     "tag": "expand",
      "date": "2026.12",
      "key": true
     },
@@ -813,7 +823,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 7,
+     "n_done": 8,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -877,7 +887,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 8,
+     "n_done": 9,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -3029,5 +3039,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-05T13:45:42 KST"
+ "_updated": "2026-12-05T16:40:19 KST"
 }
