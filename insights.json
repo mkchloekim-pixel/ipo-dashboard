@@ -2,7 +2,15 @@
  "companies": {
   "musinsoa": {
    "ipo": {
-    "signals": []
+    "signals": [
+     {
+      "date": "2026.12",
+      "kind": "filed",
+      "label": "예심 청구",
+      "hl": "무신사 IPO, 10조 상장 꿈…조만호 개인회사에 발목 잡히나(1부)",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=94593"
+     }
+    ]
    },
    "global": [
     {
@@ -3021,5 +3029,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-04T20:42:05 KST"
+ "_updated": "2026-12-05T13:45:42 KST"
 }
