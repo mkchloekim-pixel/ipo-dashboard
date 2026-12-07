@@ -157,6 +157,70 @@
      "key": true
     },
     {
+     "region": "중국",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도 추진한다",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "플랫폼 수수료 추격하는 PB…무신사의 달라진 성장 공식",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430475"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
+      },
+      {
+       "date": "2026.12",
+       "text": "中 도우인 메이크업 '치엔옌(Cheerype)', 무신사 뷰티 공식 입점...진격의",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "中 도우인 메이크업 '치엔옌(Cheerype)', 무신사 뷰티 공식 입점...진격의...",
+       "url": "https://www.greened.kr/news/articleView.html?idxno=356174"
+      },
+      {
+       "date": "2026.12",
+       "text": "해외에서는 무신사 글로벌 플랫폼과 중국 티몰 글로벌을 통해 콘텐츠를 선보인다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, K팝 아티스트 협업 확대…日·中서도 겨울 화보 공개",
+       "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197546"
+      },
+      {
+       "date": "2026.12",
+       "text": "해외에서는 무신사 글로벌과 중국 티몰 글로벌, 중국 상하이·선전 오프라인 매장을 통해 선보인다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "K팝 팬덤을 패션 소비로…무신사, 입점 브랜드 해외 판로 확대",
+       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
+      }
+     ],
+     "n_done": 6,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "중국(상하이) 법인 운영",
+     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
+     "key": true
+    },
+    {
      "region": "미국",
      "items": [
       {
@@ -268,70 +332,6 @@
      "date": "2026.12",
      "base": true,
      "note": "일본 법인 운영",
-     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
-     "key": true
-    },
-    {
-     "region": "중국",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "내년에는 중국과 동남아시아에 무신사 스탠다드 매장을 10곳 이상 추가 출점하는 한편 영국·프랑스·독일 등 유럽 시장 진출도 추진한다",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "플랫폼 수수료 추격하는 PB…무신사의 달라진 성장 공식",
-       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430475"
-      },
-      {
-       "date": "2026.12",
-       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
-       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
-      },
-      {
-       "date": "2026.12",
-       "text": "中 도우인 메이크업 '치엔옌(Cheerype)', 무신사 뷰티 공식 입점...진격의",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "中 도우인 메이크업 '치엔옌(Cheerype)', 무신사 뷰티 공식 입점...진격의...",
-       "url": "https://www.greened.kr/news/articleView.html?idxno=356174"
-      },
-      {
-       "date": "2026.12",
-       "text": "해외에서는 무신사 글로벌 플랫폼과 중국 티몰 글로벌을 통해 콘텐츠를 선보인다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, K팝 아티스트 협업 확대…日·中서도 겨울 화보 공개",
-       "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197546"
-      },
-      {
-       "date": "2026.12",
-       "text": "해외에서는 무신사 글로벌과 중국 티몰 글로벌, 중국 상하이·선전 오프라인 매장을 통해 선보인다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "K팝 팬덤을 패션 소비로…무신사, 입점 브랜드 해외 판로 확대",
-       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
-      }
-     ],
-     "n_done": 7,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.12",
-     "base": true,
-     "note": "중국(상하이) 법인 운영",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
     },
@@ -1878,7 +1878,7 @@
       }
      ],
      "n_done": 4,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3130,5 +3130,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-07T17:02:15 KST"
+ "_updated": "2026-12-07T17:57:25 KST"
 }
