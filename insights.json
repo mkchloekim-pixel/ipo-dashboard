@@ -1130,6 +1130,27 @@
    },
    "global": [
     {
+     "region": "유럽",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "비나우 '노크', 미국 10개월 새 매출 200배 늘었다고 밝혀...유럽 진출 추",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "비나우 '노크', 미국 10개월 새 매출 200배 늘었다고 밝혀...유럽 진출 추...",
+       "url": "https://www.globalepic.co.kr/view.php?ud=20261207102216563337600e7ec7_29"
+      }
+     ],
+     "n_done": 1,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
      "region": "미국",
      "items": [
       {
@@ -1153,6 +1174,16 @@
        "url": "https://www.gokorea.kr/news/articleView.html?idxno=888335"
       },
       {
+       "date": "2026.12",
+       "text": "한편, 2018년 설립된 비나우는 '넘버즈인', '퓌', '노크' 등의 브랜드를 운영하며 미국·일본 등 16개국에 진출해 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "비나우 ‘노크’, 론칭 1년만에 누적 매출 100억 돌파",
+       "url": "https://www.joongang.co.kr/article/25485266"
+      },
+      {
        "date": "2026.10",
        "text": "이 제품들은 국내 올리브영뿐 아니라 미국 아마존과 일본 큐텐 등 해외 온라인 유통 채널에서도 판매되고 있다",
        "lvl": "done",
@@ -1171,43 +1202,12 @@
        "past": false,
        "hl": "넘버즈인, 숫자 마스크팩 1억 장 판매… 국내외 유통 채널 확대",
        "url": "https://www.edaily.co.kr/News/Read?newsId=02981526645613248&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-      },
-      {
-       "date": "2026.03",
-       "text": "2024년에는 미국법인 비나우 뷰티도 설립하며 북미 공략에도 속도를 내고 있다",
-       "lvl": "plan",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "[히든챔피언②] '넘버즈인·퓌' 띄운 비나우, K뷰티 신흥 강자 우뚝",
-       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=242291"
       }
      ],
-     "n_done": 4,
+     "n_done": 5,
      "n_plan": 1,
      "level": "confirmed",
-     "tag": "new",
-     "date": "2026.12",
-     "key": true
-    },
-    {
-     "region": "유럽",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "비나우 '노크', 미국 10개월 새 매출 200배 늘었다고 밝혀...유럽 진출 추",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "비나우 '노크', 미국 10개월 새 매출 200배 늘었다고 밝혀...유럽 진출 추...",
-       "url": "https://www.globalepic.co.kr/view.php?ud=20261207102216563337600e7ec7_29"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "new",
+     "tag": "expand",
      "date": "2026.12",
      "key": true
     },
@@ -1215,6 +1215,16 @@
      "region": "일본",
      "items": [
       {
+       "date": "2026.12",
+       "text": "한편, 2018년 설립된 비나우는 '넘버즈인', '퓌', '노크' 등의 브랜드를 운영하며 미국·일본 등 16개국에 진출해 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "비나우 ‘노크’, 론칭 1년만에 누적 매출 100억 돌파",
+       "url": "https://www.joongang.co.kr/article/25485266"
+      },
+      {
        "date": "2026.10",
        "text": "이 제품들은 국내 올리브영뿐 아니라 미국 아마존과 일본 큐텐 등 해외 온라인 유통 채널에서도 판매되고 있다",
        "lvl": "done",
@@ -1235,11 +1245,11 @@
        "url": "https://www.edaily.co.kr/News/Read?newsId=02981526645613248&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
       }
      ],
-     "n_done": 2,
+     "n_done": 3,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.10",
+     "date": "2026.12",
      "base": true,
      "note": "일본 법인(BENOW JAPAN) 운영, 일본 중심 해외 비중 높음",
      "src": "https://www.benow.co.jp/",
@@ -3130,5 +3140,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-07T17:57:25 KST"
+ "_updated": "2026-12-07T21:03:16 KST"
 }
