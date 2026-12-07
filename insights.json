@@ -261,7 +261,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 12,
+     "n_done": 10,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -305,17 +305,27 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356174"
       },
       {
-       "date": "2026.11",
-       "text": "무신사는 지난해 12월 중국 상하이에 첫 오프라인 매장 2곳을 열며 해외 시장에 진출했다",
+       "date": "2026.12",
+       "text": "해외에서는 무신사 글로벌 플랫폼과 중국 티몰 글로벌을 통해 콘텐츠를 선보인다",
        "lvl": "done",
        "entry": false,
        "exp": false,
-       "past": true,
-       "hl": "무신사 “매장 100개 시대”…외국인 주문이 절반 넘었다",
-       "url": "https://biz.heraldcorp.com/article/10929961?ref=naver"
+       "past": false,
+       "hl": "무신사, K팝 아티스트 협업 확대…日·中서도 겨울 화보 공개",
+       "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197546"
+      },
+      {
+       "date": "2026.12",
+       "text": "해외에서는 무신사 글로벌과 중국 티몰 글로벌, 중국 상하이·선전 오프라인 매장을 통해 선보인다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "K팝 팬덤을 패션 소비로…무신사, 입점 브랜드 해외 판로 확대",
+       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 5,
+     "n_done": 7,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -743,11 +753,11 @@
       },
       {
        "date": "2026.12",
-       "text": "구다이글로벌의 대표 브랜드 조선미녀는 현재 호주 대형 유통체인 '콜스'의 850여 개 매장에 입점해 있다",
+       "text": "美·日이어 호주에 법인설립 K뷰티 기업 구다이글로벌이 일본과 미국에 이어 호주에 현지 법인을 설립했다고",
        "lvl": "done",
        "entry": false,
        "exp": false,
-       "past": false,
+       "past": true,
        "hl": "구다이글로벌, 호주 유통·마케팅 확대",
        "url": "https://www.mk.co.kr/article/12224169"
       },
@@ -823,7 +833,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 8,
+     "n_done": 9,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -887,7 +897,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 9,
+     "n_done": 10,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -1133,6 +1143,16 @@
        "url": "https://www.globalepic.co.kr/view.php?ud=20261207102216563337600e7ec7_29"
       },
       {
+       "date": "2026.12",
+       "text": "올해 1월 글로벌 판매를 시작한 노크는 지난달 기준 미국 시장 월 매출이 초기 대비 200배 이상 늘었다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "비나우 노크, 국내외 판매 확대… 1년간 누적 매출 100억 원",
+       "url": "https://www.gokorea.kr/news/articleView.html?idxno=888335"
+      },
+      {
        "date": "2026.10",
        "text": "이 제품들은 국내 올리브영뿐 아니라 미국 아마존과 일본 큐텐 등 해외 온라인 유통 채널에서도 판매되고 있다",
        "lvl": "done",
@@ -1163,7 +1183,7 @@
        "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=242291"
       }
      ],
-     "n_done": 3,
+     "n_done": 4,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "new",
@@ -1634,10 +1654,10 @@
       },
       {
        "date": "2026.07",
-       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국 등으로 시장을 확대해 ‘3000만불 수출의 탑’을 수…",
+       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국",
        "lvl": "done",
        "entry": false,
-       "exp": true,
+       "exp": false,
        "past": true,
        "hl": "대구서 시작한 리만코리아, 제주 품고 글로벌 라이프스타일 기업 도약",
        "url": "https://www.naeil.com/news/read/595337?ref=naver"
@@ -1666,9 +1686,9 @@
      "n_done": 3,
      "n_plan": 1,
      "level": "confirmed",
-     "tag": "expand",
+     "tag": "ongoing",
      "date": "2026.07",
-     "key": true
+     "key": false
     },
     {
      "region": "미국",
@@ -1685,10 +1705,10 @@
       },
       {
        "date": "2026.07",
-       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국 등으로 시장을 확대해 ‘3000만불 수출의 탑’을 수…",
+       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국",
        "lvl": "done",
        "entry": false,
-       "exp": true,
+       "exp": false,
        "past": true,
        "hl": "대구서 시작한 리만코리아, 제주 품고 글로벌 라이프스타일 기업 도약",
        "url": "https://www.naeil.com/news/read/595337?ref=naver"
@@ -1736,10 +1756,10 @@
       },
       {
        "date": "2026.07",
-       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국 등으로 시장을 확대해 ‘3000만불 수출의 탑’을 수…",
+       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국",
        "lvl": "done",
        "entry": false,
-       "exp": true,
+       "exp": false,
        "past": true,
        "hl": "대구서 시작한 리만코리아, 제주 품고 글로벌 라이프스타일 기업 도약",
        "url": "https://www.naeil.com/news/read/595337?ref=naver"
@@ -1777,10 +1797,10 @@
       },
       {
        "date": "2026.07",
-       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국 등으로 시장을 확대해 ‘3000만불 수출의 탑’을 수…",
+       "text": "리만코리아는 2022년 미국 시장 진출과 함께 수출 1000만달러를 달성한 뒤 대만·홍콩·멕시코·일본·영국",
        "lvl": "done",
        "entry": false,
-       "exp": true,
+       "exp": false,
        "past": true,
        "hl": "대구서 시작한 리만코리아, 제주 품고 글로벌 라이프스타일 기업 도약",
        "url": "https://www.naeil.com/news/read/595337?ref=naver"
@@ -1847,29 +1867,83 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110224"
       },
       {
-       "date": "2026.11",
-       "text": "아누아, '도쿄 뷰티 위크 2026' 참가…'PDRN 라인업' 日 공략",
+       "date": "2026.12",
+       "text": "아누아는 ‘어성초 77 수딩 토너’와 ‘PDRN 히알루론산 캡슐 100 세럼’ 등을 앞세워 미국과 유럽, 일본 등 해외 시장을 공략하고 있다",
        "lvl": "plan",
        "entry": false,
        "exp": true,
        "past": false,
-       "hl": "아누아, '도쿄 뷰티 위크 2026' 참가…'PDRN 라인업' 日 공략",
-       "url": "https://www.theguru.co.kr/news/article.html?no=109831"
+       "hl": "불닭·메디큐브·아누아 앞세워 세계로…K푸드·뷰티 수출 새 기록",
+       "url": "https://www.sedaily.com/article/20122794?ref=naver"
       }
      ],
      "n_done": 4,
-     "n_plan": 1,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.11",
+     "date": "2026.12",
      "base": true,
      "note": "일본 법인 2021년 설립",
      "src": "https://www.thebell.co.kr/front/newsview.asp?key=202407161113121840104171",
      "key": true
     },
     {
+     "region": "유럽",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "아누아는 지난해 미국 울타뷰티 매장 1400여 곳에 입점했으며 바이오던스 역시 북미 코스트코와 미국 세포라에 이어 올해 프랑스의 쁘렝땅 백화점까지 진출했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "이경수 금탑산업훈장 뒤엔 메디큐브·아누아·바이오던스 있다, 코스맥...",
+       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453859"
+      },
+      {
+       "date": "2026.08",
+       "text": "아누아, 글로벌 면세 하이네만 입점…유럽·중동 영토 넓힌다",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "아누아, 글로벌 면세 하이네만 입점…유럽·중동 영토 넓힌다",
+       "url": "https://www.theguru.co.kr/news/article.html?no=105333"
+      },
+      {
+       "date": "2026.12",
+       "text": "아누아는 ‘어성초 77 수딩 토너’와 ‘PDRN 히알루론산 캡슐 100 세럼’ 등을 앞세워 미국과 유럽, 일본 등 해외 시장을 공략하고 있다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "불닭·메디큐브·아누아 앞세워 세계로…K푸드·뷰티 수출 새 기록",
+       "url": "https://www.sedaily.com/article/20122794?ref=naver"
+      }
+     ],
+     "n_done": 2,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "아누아 유럽 판매(글로벌 세일즈 채용 기사 기준)",
+     "src": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2457904",
+     "key": true
+    },
+    {
      "region": "미국",
      "items": [
+      {
+       "date": "2026.12",
+       "text": "아누아는 지난해 미국 울타뷰티 매장 1400여 곳에 입점했으며 바이오던스 역시 북미 코스트코와 미국 세포라에 이어 올해 프랑스의 쁘렝땅 백화점까지 진출했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "이경수 금탑산업훈장 뒤엔 메디큐브·아누아·바이오던스 있다, 코스맥...",
+       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453859"
+      },
       {
        "date": "2026.10",
        "text": "프롬랩스는 미국 아마존에 이어 북미 세포라 1200여개 매장에 입점하며 해외 매출",
@@ -1889,40 +1963,26 @@
        "past": false,
        "hl": "더파운더즈, 북미 세포라 1200개 매장 진출한 ‘프롬랩스’ 글로벌 마케...",
        "url": "https://www.venturesquare.net/1120938/"
+      },
+      {
+       "date": "2026.12",
+       "text": "아누아는 ‘어성초 77 수딩 토너’와 ‘PDRN 히알루론산 캡슐 100 세럼’ 등을 앞세워 미국과 유럽, 일본 등 해외 시장을 공략하고 있다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "불닭·메디큐브·아누아 앞세워 세계로…K푸드·뷰티 수출 새 기록",
+       "url": "https://www.sedaily.com/article/20122794?ref=naver"
       }
      ],
-     "n_done": 2,
-     "n_plan": 0,
+     "n_done": 3,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
-     "date": "2026.10",
+     "date": "2026.12",
      "base": true,
      "note": "미국 법인(Anua Inc.) 보유, 핵심 인력은 한국 상주",
      "src": "https://thefounders.careers/home-brand",
-     "key": true
-    },
-    {
-     "region": "유럽",
-     "items": [
-      {
-       "date": "2026.08",
-       "text": "아누아, 글로벌 면세 하이네만 입점…유럽·중동 영토 넓힌다",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "아누아, 글로벌 면세 하이네만 입점…유럽·중동 영토 넓힌다",
-       "url": "https://www.theguru.co.kr/news/article.html?no=105333"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.08",
-     "base": true,
-     "note": "아누아 유럽 판매(글로벌 세일즈 채용 기사 기준)",
-     "src": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2457904",
      "key": true
     },
     {
@@ -3070,5 +3130,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-07T13:42:24 KST"
+ "_updated": "2026-12-07T17:02:15 KST"
 }
