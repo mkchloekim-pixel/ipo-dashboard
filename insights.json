@@ -2294,7 +2294,7 @@
       }
      ],
      "n_done": 9,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -3180,5 +3180,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-08T19:56:38 KST"
+ "_updated": "2026-12-08T20:16:58 KST"
 }
