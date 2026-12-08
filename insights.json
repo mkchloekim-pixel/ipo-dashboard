@@ -2220,6 +2220,67 @@
    },
    "global": [
     {
+     "region": "일본",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "하이라이트브랜즈, 코닥어패럴 일본 도쿄 시부야 파르코 정규 매장 개점",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "하이라이트브랜즈, 코닥어패럴 일본 도쿄 시부야 파르코 정규 매장 개점...",
+       "url": "https://www.the-stock.kr/news/articleView.html?idxno=34030"
+      },
+      {
+       "date": "2026.12",
+       "text": "코닥어패럴, 日 매출 5배 돌파…시부야 파르코 입점",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": true,
+       "hl": "코닥어패럴, 日 매출 5배 돌파…시부야 파르코 입점",
+       "url": "http://www.ktnews.com/news/articleView.html?idxno=150753"
+      },
+      {
+       "date": "2026.12",
+       "text": "코닥어패럴, 일본 진출 1년 반 만에 매출 5배…파르코 입점",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "코닥어패럴, 일본 진출 1년 반 만에 매출 5배…파르코 입점",
+       "url": "https://www.cstimes.com/news/articleView.html?idxno=731017"
+      },
+      {
+       "date": "2026.09",
+       "text": "코닥어패럴, 日 요코하마 매장 오픈…열도 유통망 확장 속도",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "코닥어패럴, 日 요코하마 매장 오픈…열도 유통망 확장 속도",
+       "url": "https://www.theguru.co.kr/news/article.html?no=107284"
+      },
+      {
+       "date": "2026.07",
+       "text": "주요 매장 해외 관광객 매출 80~90% 달해 중국, 일본, 동남아 이어 미국 진출도 추진 하이라이트브랜즈(대표 이준권)가 라이프스타일 브랜드 '코닥어패럴(Ko…",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "코닥어패럴, 한국 성공 발판으로 글로벌 확장",
+       "url": "http://www.apparelnews.co.kr/news/news_view/?idx=226394"
+      }
+     ],
+     "n_done": 4,
+     "n_plan": 2,
+     "level": "confirmed",
+     "tag": "expand",
+     "date": "2026.12",
+     "key": true
+    },
+    {
      "region": "중국",
      "items": [
       {
@@ -2269,47 +2330,6 @@
      "tag": "new",
      "date": "2026.11",
      "key": true
-    },
-    {
-     "region": "일본",
-     "items": [
-      {
-       "date": "2026.09",
-       "text": "코닥어패럴, 日 요코하마 매장 오픈…열도 유통망 확장 속도",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "코닥어패럴, 日 요코하마 매장 오픈…열도 유통망 확장 속도",
-       "url": "https://www.theguru.co.kr/news/article.html?no=107284"
-      },
-      {
-       "date": "2026.07",
-       "text": "주요 매장 해외 관광객 매출 80~90% 달해 중국, 일본, 동남아 이어 미국 진출도 추진 하이라이트브랜즈(대표 이준권)가 라이프스타일 브랜드 '코닥어패럴(Ko…",
-       "lvl": "plan",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "코닥어패럴, 한국 성공 발판으로 글로벌 확장",
-       "url": "http://www.apparelnews.co.kr/news/news_view/?idx=226394"
-      },
-      {
-       "date": "2026.04",
-       "text": "도쿄서 터진 체리와 필름 감성...하이라이트브랜즈, 일본 공략 전략 적",
-       "lvl": "plan",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "도쿄서 터진 체리와 필름 감성...하이라이트브랜즈, 일본 공략 전략 적...",
-       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=446786"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 2,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.09",
-     "key": false
     },
     {
      "region": "동남아",
@@ -3140,5 +3160,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-07T21:03:16 KST"
+ "_updated": "2026-12-08T17:39:05 KST"
 }
