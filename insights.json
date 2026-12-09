@@ -201,7 +201,7 @@
       },
       {
        "date": "2026.12",
-       "text": "무신사 글로벌과 중국 티몰 글로벌, 중국 상하이·선전 오프라인 매장을 통해 선보인다",
+       "text": "해외에서는 무신사 글로벌과 중국 티몰 글로벌, 중국 상하이·선전 오프라인 매장을 통해 선보인다",
        "lvl": "done",
        "entry": false,
        "exp": false,
@@ -210,7 +210,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 6,
+     "n_done": 10,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -264,7 +264,7 @@
        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432214"
       }
      ],
-     "n_done": 5,
+     "n_done": 4,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "expand",
@@ -325,8 +325,8 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 9,
-     "n_plan": 3,
+     "n_done": 8,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -753,11 +753,11 @@
       },
       {
        "date": "2026.12",
-       "text": "美·日이어 호주에 법인설립 K뷰티 기업 구다이글로벌이 일본과 미국에 이어 호주에 현지 법인을 설립했다고",
+       "text": "브랜드 조선미녀는 현재 호주 대형 유통체인 '콜스'의 850여 개 매장에 입점해 있다",
        "lvl": "done",
        "entry": false,
        "exp": false,
-       "past": true,
+       "past": false,
        "hl": "구다이글로벌, 호주 유통·마케팅 확대",
        "url": "https://www.mk.co.kr/article/12224169"
       },
@@ -772,7 +772,7 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 20,
+     "n_done": 19,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -833,7 +833,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 8,
+     "n_done": 7,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -897,7 +897,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 9,
+     "n_done": 8,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -1581,7 +1581,7 @@
        "url": "https://www.naeil.com/news/read/595337?ref=naver"
       }
      ],
-     "n_done": 7,
+     "n_done": 6,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "expand",
@@ -1783,10 +1783,20 @@
        "past": false,
        "hl": "[인터뷰] 강영재 리만코리아 대표, \"K-뷰티의 미래는 원료에 있다\"",
        "url": "https://www.idaegu.com/news/articleView.html?idxno=664384"
+      },
+      {
+       "date": "2026.04",
+       "text": "◇티슈·치약 등 생활용품 확장…유럽·남미 등 글로벌 공략 속도 리만코리아는 제주에서 찾은 클로렐라 기반",
+       "lvl": "plan",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "[현장] \"병풀부터 클로렐라까지\"…리만코리아, '제주 라이프스타일 기업...",
+       "url": "https://www.goodkyung.com/news/articleView.html?idxno=285336"
       }
      ],
      "n_done": 3,
-     "n_plan": 1,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.07",
@@ -1834,10 +1844,20 @@
        "past": false,
        "hl": "[인터뷰] 강영재 리만코리아 대표, \"K-뷰티의 미래는 원료에 있다\"",
        "url": "https://www.idaegu.com/news/articleView.html?idxno=664384"
+      },
+      {
+       "date": "2026.04",
+       "text": "◇티슈·치약 등 생활용품 확장…유럽·남미 등 글로벌 공략 속도 리만코리아는 제주에서 찾은 클로렐라 기반",
+       "lvl": "plan",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "[현장] \"병풀부터 클로렐라까지\"…리만코리아, '제주 라이프스타일 기업...",
+       "url": "https://www.goodkyung.com/news/articleView.html?idxno=285336"
       }
      ],
      "n_done": 3,
-     "n_plan": 1,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.07",
@@ -2293,7 +2313,7 @@
        "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229501"
       }
      ],
-     "n_done": 10,
+     "n_done": 9,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
@@ -3180,5 +3200,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-09T17:00:13 KST"
+ "_updated": "2026-12-09T20:14:52 KST"
 }
