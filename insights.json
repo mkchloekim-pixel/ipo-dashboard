@@ -772,7 +772,7 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 19,
+     "n_done": 20,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -2293,8 +2293,8 @@
        "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229501"
       }
      ],
-     "n_done": 9,
-     "n_plan": 1,
+     "n_done": 10,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -3180,5 +3180,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-08T22:40:18 KST"
+ "_updated": "2026-12-09T17:00:13 KST"
 }
