@@ -139,6 +139,16 @@
        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432214"
       },
       {
+       "date": "2026.12",
+       "text": "10월 12일부터 8일간 일본·미국·대만·홍콩 등 13개 국가·지역에서 동시 운영된 ‘글로벌 온라인 기획전’에는 무신사 글로벌몰 입점 브랜드 28개사가 참여해…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "서울패션허브, 무신사 협업 온라인ㆍ봉제 일감 매출 16억 창출",
+       "url": "https://www.fashionbiz.co.kr/article/231722"
+      },
+      {
        "date": "2026.11",
        "text": "명인화장품, 홍콩 코스모프로프 참가·무신사 뷰티 성수 입점…국내외",
        "lvl": "done",
@@ -149,7 +159,7 @@
        "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=397683"
       }
      ],
-     "n_done": 2,
+     "n_done": 3,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
@@ -210,8 +220,8 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 10,
-     "n_plan": 0,
+     "n_done": 8,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -262,13 +272,57 @@
        "past": false,
        "hl": "무신사, '무진장 겨울 블프' 누적 판매액 4000억원 돌파",
        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432214"
+      },
+      {
+       "date": "2026.12",
+       "text": "10월 12일부터 8일간 일본·미국·대만·홍콩 등 13개 국가·지역에서 동시 운영된 ‘글로벌 온라인 기획전’에는 무신사 글로벌몰 입점 브랜드 28개사가 참여해…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "서울패션허브, 무신사 협업 온라인ㆍ봉제 일감 매출 16억 창출",
+       "url": "https://www.fashionbiz.co.kr/article/231722"
       }
      ],
-     "n_done": 4,
+     "n_done": 5,
      "n_plan": 0,
      "level": "confirmed",
-     "tag": "expand",
+     "tag": "new",
      "date": "2026.12",
+     "key": true
+    },
+    {
+     "region": "대만",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "같은 기간 무신사 글로벌 스토어에서 열린 '몬스터 세일' 거래액은 전년 동기 대비 67% 증가해 역대 최대치를 경신했으며, 일본·미국이 주력을 이룬 가운데 홍콩…",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "무신사, '무진장 겨울 블프' 누적 판매액 4000억원 돌파",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432214"
+      },
+      {
+       "date": "2026.12",
+       "text": "10월 12일부터 8일간 일본·미국·대만·홍콩 등 13개 국가·지역에서 동시 운영된 ‘글로벌 온라인 기획전’에는 무신사 글로벌몰 입점 브랜드 28개사가 참여해…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "서울패션허브, 무신사 협업 온라인ㆍ봉제 일감 매출 16억 창출",
+       "url": "https://www.fashionbiz.co.kr/article/231722"
+      }
+     ],
+     "n_done": 2,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "대만 현지법인 설립(2026.07)",
+     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
     },
     {
@@ -332,30 +386,6 @@
      "date": "2026.12",
      "base": true,
      "note": "일본 법인 운영",
-     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
-     "key": true
-    },
-    {
-     "region": "대만",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "같은 기간 무신사 글로벌 스토어에서 열린 '몬스터 세일' 거래액은 전년 동기 대비 67% 증가해 역대 최대치를 경신했으며, 일본·미국이 주력을 이룬 가운데 홍콩…",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "무신사, '무진장 겨울 블프' 누적 판매액 4000억원 돌파",
-       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432214"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.12",
-     "base": true,
-     "note": "대만 현지법인 설립(2026.07)",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
     },
@@ -719,67 +749,6 @@
      "key": true
     },
     {
-     "region": "호주",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
-       "url": "https://www.hankyung.com/article/2026120255051"
-      },
-      {
-       "date": "2026.12",
-       "text": "대표 브랜드 조선미녀는 9월 호주 대형 슈퍼마켓 체인 콜스에 입점해 현지 850여개 매장에서 인삼 클렌징오일과 에센스워터",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "에이피알·구다이글로벌, 호주에 나란히 법인…K뷰티 현지 영업 강화",
-       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002452"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": true,
-       "hl": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
-       "url": "https://www.asiatime.co.kr/article/20261202500402"
-      },
-      {
-       "date": "2026.12",
-       "text": "브랜드 조선미녀는 현재 호주 대형 유통체인 '콜스'의 850여 개 매장에 입점해 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 호주 유통·마케팅 확대",
-       "url": "https://www.mk.co.kr/article/12224169"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
-       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
-      }
-     ],
-     "n_done": 19,
-     "n_plan": 1,
-     "level": "confirmed",
-     "tag": "expand",
-     "date": "2026.12",
-     "key": true
-    },
-    {
      "region": "일본",
      "items": [
       {
@@ -897,7 +866,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 8,
+     "n_done": 7,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -905,6 +874,67 @@
      "base": true,
      "note": "미국 법인(구다이글로벌 USA) 유통 거점",
      "src": "https://www.goodai-global.com/ko",
+     "key": true
+    },
+    {
+     "region": "호주",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "url": "https://www.hankyung.com/article/2026120255051"
+      },
+      {
+       "date": "2026.12",
+       "text": "대표 브랜드 조선미녀는 9월 호주 대형 슈퍼마켓 체인 콜스에 입점해 현지 850여개 매장에서 인삼 클렌징오일과 에센스워터",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "에이피알·구다이글로벌, 호주에 나란히 법인…K뷰티 현지 영업 강화",
+       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002452"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, K뷰티 성장세 타고 호주 법인 설립",
+       "url": "https://www.asiatime.co.kr/article/20261202500402"
+      },
+      {
+       "date": "2026.12",
+       "text": "브랜드 조선미녀는 현재 호주 대형 유통체인 '콜스'의 850여 개 매장에 입점해 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 호주 유통·마케팅 확대",
+       "url": "https://www.mk.co.kr/article/12224169"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
+       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
+      }
+     ],
+     "n_done": 19,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "expand",
+     "date": "2026.12",
      "key": true
     },
     {
@@ -1582,7 +1612,7 @@
       }
      ],
      "n_done": 6,
-     "n_plan": 0,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -2313,7 +2343,7 @@
        "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229501"
       }
      ],
-     "n_done": 9,
+     "n_done": 10,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
@@ -3200,5 +3230,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-10T20:36:41 KST"
+ "_updated": "2026-12-10T23:25:20 KST"
 }
