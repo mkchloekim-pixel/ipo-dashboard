@@ -867,7 +867,7 @@
       }
      ],
      "n_done": 7,
-     "n_plan": 1,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3260,5 +3260,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-15T02:58:26 KST"
+ "_updated": "2026-12-16T02:05:09 KST"
 }
