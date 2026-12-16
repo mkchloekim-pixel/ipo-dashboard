@@ -27,6 +27,16 @@
        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430475"
       },
       {
+       "date": "2026.12",
+       "text": "무신사는 내년 중국과 동남아에 매장을 10곳 이상 추가 출점하고 영국·프랑스·독일 등 유럽 시장까지 깃발을 꽂겠다는 청사진을 그리고 있다",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "[기업 DNA 대해부] 무신사 ①'고3 스니커즈 덕후'의 25년···'성수·마닐...",
+       "url": "https://www.smartbizn.com/news/articleView.html?idxno=162260"
+      },
+      {
        "date": "2026.11",
        "text": "무신사, 내년 유럽 온라인 시장 진출…‘글로벌 스토어’ 확대",
        "lvl": "done",
@@ -57,7 +67,7 @@
        "url": "https://www.mt.co.kr/living/2026/11/26/2026112517384548425"
       }
      ],
-     "n_done": 2,
+     "n_done": 3,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "new",
@@ -234,7 +244,7 @@
        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198906"
       }
      ],
-     "n_done": 7,
+     "n_done": 9,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -295,7 +305,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 16,
+     "n_done": 26,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -359,7 +369,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 11,
+     "n_done": 12,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -1002,10 +1012,10 @@
        "url": "https://www.lawissue.co.kr/view.php?ud=202611121540242481204ead0791_12"
       }
      ],
-     "n_done": 7,
+     "n_done": 5,
      "n_plan": 1,
      "level": "confirmed",
-     "tag": "expand",
+     "tag": "new",
      "date": "2026.11",
      "key": true
     },
@@ -2693,10 +2703,10 @@
      "items": [
       {
        "date": "2026.12",
-       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을",
+       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을 확대했다",
        "lvl": "done",
        "entry": true,
-       "exp": false,
+       "exp": true,
        "past": false,
        "hl": "2026년 결산 베스트오브베스트★마뗑킴★",
        "url": "http://www.ktnews.com/news/articleView.html?idxno=150615"
@@ -2727,10 +2737,10 @@
      "items": [
       {
        "date": "2026.12",
-       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을",
+       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을 확대했다",
        "lvl": "done",
        "entry": true,
-       "exp": false,
+       "exp": true,
        "past": false,
        "hl": "2026년 결산 베스트오브베스트★마뗑킴★",
        "url": "http://www.ktnews.com/news/articleView.html?idxno=150615"
@@ -2850,10 +2860,10 @@
       },
       {
        "date": "2026.12",
-       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을",
+       "text": "올해 마뗑킴은 몽골, 베트남, 세네갈 등 신규 시장에 진출하고 중국 베이징에도 매장을 열며 글로벌 유통망을 확대했다",
        "lvl": "done",
        "entry": true,
-       "exp": false,
+       "exp": true,
        "past": false,
        "hl": "2026년 결산 베스트오브베스트★마뗑킴★",
        "url": "http://www.ktnews.com/news/articleView.html?idxno=150615"
@@ -3280,5 +3290,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-16T19:20:07 KST"
+ "_updated": "2026-12-16T20:46:06 KST"
 }
