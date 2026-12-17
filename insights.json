@@ -244,7 +244,7 @@
        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198906"
       }
      ],
-     "n_done": 9,
+     "n_done": 10,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -305,7 +305,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 24,
+     "n_done": 19,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -369,7 +369,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 12,
+     "n_done": 13,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -429,6 +429,16 @@
      "region": "미국",
      "items": [
       {
+       "date": "2026.12",
+       "text": "현재 국내에서는 뷰티컬리를 통해 단독 판매 중이며 미국에서는 아마존과 틱톡샵을 통해 현지 소비자들과 접점을 넓히고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "[단독] 김슬아가 직접 키우는 K뷰티…컬리, 자체 브랜드로 美 시장 승부...",
+       "url": "https://www.news1.kr/industry/distribution/6388363"
+      },
+      {
        "date": "2026.11",
        "text": "컬리, 뷰티 PB 해외 진출 본격…美 아마존·틱톡샵 연내 입점",
        "lvl": "done",
@@ -467,23 +477,13 @@
        "past": true,
        "hl": "[THE CEO] 김슬아 컬리 대표",
        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=730701"
-      },
-      {
-       "date": "2026.10",
-       "text": "美 진출 1년 맞은 컬리USA…현지 인지도·고객 기반 확대 과제",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "美 진출 1년 맞은 컬리USA…현지 인지도·고객 기반 확대 과제",
-       "url": "https://www.dailian.co.kr/news/view/1705430/?sc=Naver"
       }
      ],
-     "n_done": 5,
+     "n_done": 6,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
-     "date": "2026.11",
+     "date": "2026.12",
      "key": true
     },
     {
@@ -2415,7 +2415,7 @@
       }
      ],
      "n_done": 13,
-     "n_plan": 3,
+     "n_plan": 4,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -3290,5 +3290,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-17T12:34:46 KST"
+ "_updated": "2026-12-17T14:47:29 KST"
 }
