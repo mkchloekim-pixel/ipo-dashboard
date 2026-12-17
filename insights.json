@@ -369,7 +369,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 13,
+     "n_done": 14,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -857,7 +857,7 @@
       }
      ],
      "n_done": 7,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3290,5 +3290,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-17T15:38:26 KST"
+ "_updated": "2026-12-17T17:50:01 KST"
 }
