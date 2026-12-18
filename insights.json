@@ -369,7 +369,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 14,
+     "n_done": 13,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -1326,7 +1326,29 @@
   },
   "bnb": {
    "ipo": {
-    "signals": []
+    "signals": [
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
+      "hl": "비앤비코리아, 역대 최대 실적에 IPO 본격화…코스닥 상장예심 승인",
+      "url": "https://www.hankyung.com/article/202612188352g"
+     },
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
+      "hl": "[더벨][비앤비코리아 IPO] 올해 마지막 예심 승인, K-뷰티 수혜 기대주 ...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171817348760109452"
+     },
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
+      "hl": "[IPO챗] 비앤비코리아, 코스닥 상장예비심사 승인",
+      "url": "https://www.yna.co.kr/view/AKR20261218059700008?input=1195m"
+     }
+    ]
    },
    "global": [],
    "investors": [],
@@ -2510,6 +2532,13 @@
    "ipo": {
     "signals": [
      {
+      "date": "2026.12",
+      "kind": "offering",
+      "label": "공모·수요예측",
+      "hl": "[피스피스스튜디오 IPO] 공모가 82% 추락…7세 딸은 이태원 63억 주택매...",
+      "url": "https://dealsite.co.kr/articles/174862"
+     },
+     {
       "date": "2026.11",
       "kind": "listed",
       "label": "상장 완료",
@@ -2534,39 +2563,18 @@
    },
    "global": [
     {
-     "region": "동남아",
-     "items": [
-      {
-       "date": "2026.11",
-       "text": "마르디메크르디, 태국 정규 매장 오픈… 아시아 유통망 확대",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "마르디메크르디, 태국 정규 매장 오픈… 아시아 유통망 확대",
-       "url": "https://www.fashionbiz.co.kr/article/230806"
-      },
-      {
-       "date": "2026.11",
-       "text": "피스피스스튜디오 '마르디 메크르디', 태국 등 亞 주요 시장 공략 '가속",
-       "lvl": "plan",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "피스피스스튜디오 '마르디 메크르디', 태국 등 亞 주요 시장 공략 '가속...",
-       "url": "https://www.widedaily.com/news/articleView.html?idxno=302790"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 1,
-     "level": "confirmed",
-     "tag": "expand",
-     "date": "2026.11",
-     "key": true
-    },
-    {
      "region": "중국",
      "items": [
+      {
+       "date": "2026.12",
+       "text": "[모닝 리포트] \"피스피스스튜디오, 중국 직진출 효과 가시화\"",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "[모닝 리포트] \"피스피스스튜디오, 중국 직진출 효과 가시화\"",
+       "url": "https://www.newspim.com/news/view/20261218000103"
+      },
       {
        "date": "2026.11",
        "text": "컨템포러리 패션 브랜드 '마르디 메크르디' 등을 운영하는 이 회사가 중국 내 라이선스 사업을 종료하고 현지 법인 중심의 직접 진출 체제로 전환하는 과정에서, 물…",
@@ -2606,24 +2614,45 @@
        "past": true,
        "hl": "피스피스스튜디오 '마르디 메크르디', 태국 방콕 정규 매장 등 아시아 ...",
        "url": "https://www.the-stock.kr/news/articleView.html?idxno=33717"
-      },
-      {
-       "date": "2026.10",
-       "text": "피스피스스튜디오는 올해 상반기 중국 현지 법인을 설립한 뒤 지난 6월 직진출 온라인 판매 첫날에도 약",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "피스피스스튜디오, 중국 광군제 흥행...\"첫날 마르디 메크르디 판매 15억...",
-       "url": "http://www.paxetv.com/news/articleView.html?idxno=285254"
       }
      ],
-     "n_done": 8,
+     "n_done": 9,
      "n_plan": 1,
      "level": "confirmed",
-     "tag": "ongoing",
+     "tag": "expand",
+     "date": "2026.12",
+     "key": true
+    },
+    {
+     "region": "동남아",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "마르디메크르디, 태국 정규 매장 오픈… 아시아 유통망 확대",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "마르디메크르디, 태국 정규 매장 오픈… 아시아 유통망 확대",
+       "url": "https://www.fashionbiz.co.kr/article/230806"
+      },
+      {
+       "date": "2026.11",
+       "text": "피스피스스튜디오 '마르디 메크르디', 태국 등 亞 주요 시장 공략 '가속",
+       "lvl": "plan",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "피스피스스튜디오 '마르디 메크르디', 태국 등 亞 주요 시장 공략 '가속...",
+       "url": "https://www.widedaily.com/news/articleView.html?idxno=302790"
+      }
+     ],
+     "n_done": 1,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "expand",
      "date": "2026.11",
-     "key": false
+     "key": true
     },
     {
      "region": "일본",
@@ -3290,5 +3319,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-17T17:50:01 KST"
+ "_updated": "2026-12-18T11:47:18 KST"
 }
