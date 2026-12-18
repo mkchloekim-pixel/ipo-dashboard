@@ -1331,6 +1331,20 @@
       "date": "2026.12",
       "kind": "approved",
       "label": "예심 승인",
+      "hl": "비앤비코리아, 상장 예심 통과…미래에셋증권과 IPO 속도",
+      "url": "https://www.newspost.kr/news/articleView.html?idxno=228644"
+     },
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
+      "hl": "비앤비코리아, 코스닥 상장예비심사 승인… IPO 본격 추진",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896167"
+     },
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
       "hl": "비앤비코리아, 역대 최대 실적에 IPO 본격화…코스닥 상장예심 승인",
       "url": "https://www.hankyung.com/article/202612188352g"
      },
@@ -1340,13 +1354,6 @@
       "label": "예심 승인",
       "hl": "[더벨][비앤비코리아 IPO] 올해 마지막 예심 승인, K-뷰티 수혜 기대주 ...",
       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171817348760109452"
-     },
-     {
-      "date": "2026.12",
-      "kind": "approved",
-      "label": "예심 승인",
-      "hl": "[IPO챗] 비앤비코리아, 코스닥 상장예비심사 승인",
-      "url": "https://www.yna.co.kr/view/AKR20261218059700008?input=1195m"
      }
     ]
    },
@@ -3472,5 +3479,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-18T14:55:12 KST"
+ "_updated": "2026-12-18T17:44:15 KST"
 }
