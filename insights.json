@@ -305,7 +305,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 19,
+     "n_done": 16,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -369,7 +369,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 13,
+     "n_done": 14,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -479,7 +479,7 @@
        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=730701"
       }
      ],
-     "n_done": 6,
+     "n_done": 5,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -2616,7 +2616,7 @@
        "url": "https://www.the-stock.kr/news/articleView.html?idxno=33717"
       }
      ],
-     "n_done": 9,
+     "n_done": 8,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -3062,6 +3062,36 @@
      "region": "동남아",
      "items": [
       {
+       "date": "2026.12",
+       "text": "그레인온의 효소 제품이 첫 'K-마크'를 달고 미국·중국·일본·베트남 등 16개국에 수출됩니다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "'1호 K-브랜드' 그레인온 효소 출격…\"국가인증 확대\"",
+       "url": "https://biz.sbs.co.kr/article_hub/20000353730?division=NAVER"
+      },
+      {
+       "date": "2026.12",
+       "text": "지식재산처가 공개한 1호 제품은 식품 기업 그레인온의 효소 제품으로, 미국과 중국, 일본, 베트남 등 16개국에 수출할 예정이다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "국가인증 K-상표 1호는 그레인온 효소 제품…미국·일본 등 16개국 수출...",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=852815"
+      },
+      {
+       "date": "2026.12",
+       "text": "이 제품은 미국·중국·일본·베트남 등 16개국에 수출될 예정이다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "지식재산처 K-브랜드 국가인증상표 1호 생산…'그레인온' 효소 제품",
+       "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
+      },
+      {
        "date": "2026.09",
        "text": "그레인온, ‘비타푸드 아시아 2026’ 참가…글로벌·동남아 시장 공략 가",
        "lvl": "plan",
@@ -3082,11 +3112,134 @@
        "url": "https://view.asiae.co.kr/article/2025120114400355694"
       }
      ],
-     "n_done": 0,
+     "n_done": 1,
+     "n_plan": 4,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "key": false
+    },
+    {
+     "region": "미국",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "그레인온의 효소 제품이 첫 'K-마크'를 달고 미국·중국·일본·베트남 등 16개국에 수출됩니다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "'1호 K-브랜드' 그레인온 효소 출격…\"국가인증 확대\"",
+       "url": "https://biz.sbs.co.kr/article_hub/20000353730?division=NAVER"
+      },
+      {
+       "date": "2026.12",
+       "text": "국가인증 K-상표 1호는 그레인온 효소 제품…미국·일본 등 16개국 수출",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "국가인증 K-상표 1호는 그레인온 효소 제품…미국·일본 등 16개국 수출...",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=852815"
+      },
+      {
+       "date": "2026.12",
+       "text": "이 제품은 미국·중국·일본·베트남 등 16개국에 수출될 예정이다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "지식재산처 K-브랜드 국가인증상표 1호 생산…'그레인온' 효소 제품",
+       "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
+      }
+     ],
+     "n_done": 2,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "key": false
+    },
+    {
+     "region": "일본",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "그레인온의 효소 제품이 첫 'K-마크'를 달고 미국·중국·일본·베트남 등 16개국에 수출됩니다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "'1호 K-브랜드' 그레인온 효소 출격…\"국가인증 확대\"",
+       "url": "https://biz.sbs.co.kr/article_hub/20000353730?division=NAVER"
+      },
+      {
+       "date": "2026.12",
+       "text": "국가인증 K-상표 1호는 그레인온 효소 제품…미국·일본 등 16개국 수출",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "국가인증 K-상표 1호는 그레인온 효소 제품…미국·일본 등 16개국 수출...",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=852815"
+      },
+      {
+       "date": "2026.12",
+       "text": "이 제품은 미국·중국·일본·베트남 등 16개국에 수출될 예정이다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "지식재산처 K-브랜드 국가인증상표 1호 생산…'그레인온' 효소 제품",
+       "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
+      }
+     ],
+     "n_done": 2,
+     "n_plan": 1,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "key": false
+    },
+    {
+     "region": "중국",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "그레인온의 효소 제품이 첫 'K-마크'를 달고 미국·중국·일본·베트남 등 16개국에 수출됩니다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "'1호 K-브랜드' 그레인온 효소 출격…\"국가인증 확대\"",
+       "url": "https://biz.sbs.co.kr/article_hub/20000353730?division=NAVER"
+      },
+      {
+       "date": "2026.12",
+       "text": "지식재산처가 공개한 1호 제품은 식품 기업 그레인온의 효소 제품으로, 미국과 중국, 일본, 베트남 등 16개국에 수출할 예정이다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "국가인증 K-상표 1호는 그레인온 효소 제품…미국·일본 등 16개국 수출...",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=852815"
+      },
+      {
+       "date": "2026.12",
+       "text": "이 제품은 미국·중국·일본·베트남 등 16개국에 수출될 예정이다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "지식재산처 K-브랜드 국가인증상표 1호 생산…'그레인온' 효소 제품",
+       "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
+      }
+     ],
+     "n_done": 1,
      "n_plan": 2,
-     "level": "planned",
-     "tag": "planned",
-     "date": "2026.09",
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
      "key": false
     }
    ],
@@ -3319,5 +3472,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-18T11:47:18 KST"
+ "_updated": "2026-12-18T14:16:21 KST"
 }
