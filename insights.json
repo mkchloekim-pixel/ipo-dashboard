@@ -305,7 +305,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 16,
+     "n_done": 17,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -369,7 +369,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 14,
+     "n_done": 13,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2451,7 +2451,7 @@
       }
      ],
      "n_done": 13,
-     "n_plan": 4,
+     "n_plan": 3,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -3106,6 +3106,16 @@
        "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
       },
       {
+       "date": "2026.12",
+       "text": "지난 10월 7일 제도가 시행된 지 두 달여 만이다.1호 제품은 그레인온의 효소 제품으로, 미국·중국·일본·베트남 등 16개국에 수출될 예정이다.이를 시작으로…",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "그레인온 효소 제품, K-상표 부착 첫 제품... 미국·중국 등 16개국 수출",
+       "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=102830"
+      },
+      {
        "date": "2026.09",
        "text": "그레인온, ‘비타푸드 아시아 2026’ 참가…글로벌·동남아 시장 공략 가",
        "lvl": "plan",
@@ -3114,20 +3124,10 @@
        "past": false,
        "hl": "그레인온, ‘비타푸드 아시아 2026’ 참가…글로벌·동남아 시장 공략 가...",
        "url": "https://view.asiae.co.kr/article/2026090410242125068"
-      },
-      {
-       "date": "2025.12",
-       "text": "그레인온 관계자는 \"정제 효소가 아닌 원물 기반 발효 효소로 시장을 확장하고 있으며, 이탈리아·일본·동남아 등 해외 플랫폼에서도 성장세가 뚜렷하다\"며, \"202…",
-       "lvl": "plan",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "그레인온, 벤처천억기업 행사서 ‘신 성장 대표 기업’ 선정",
-       "url": "https://view.asiae.co.kr/article/2025120114400355694"
       }
      ],
      "n_done": 1,
-     "n_plan": 4,
+     "n_plan": 5,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3158,6 +3158,16 @@
       },
       {
        "date": "2026.12",
+       "text": "그레인온 효소 제품, K-상표 부착 첫 제품... 미국·중국 등 16개국 수출",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "그레인온 효소 제품, K-상표 부착 첫 제품... 미국·중국 등 16개국 수출",
+       "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=102830"
+      },
+      {
+       "date": "2026.12",
        "text": "이 제품은 미국·중국·일본·베트남 등 16개국에 수출될 예정이다",
        "lvl": "plan",
        "entry": false,
@@ -3167,7 +3177,7 @@
        "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
       }
      ],
-     "n_done": 2,
+     "n_done": 3,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -3199,6 +3209,16 @@
       },
       {
        "date": "2026.12",
+       "text": "유통업계, 연말 정기 세일 '신면세일' 진행·'그레인온' 일본 독점 수출",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "유통업계, 연말 정기 세일 '신면세일' 진행·'그레인온' 일본 독점 수출...",
+       "url": "https://www.wsobi.com/news/articleView.html?idxno=400667"
+      },
+      {
+       "date": "2026.12",
        "text": "이 제품은 미국·중국·일본·베트남 등 16개국에 수출될 예정이다",
        "lvl": "plan",
        "entry": false,
@@ -3206,10 +3226,20 @@
        "past": false,
        "hl": "지식재산처 K-브랜드 국가인증상표 1호 생산…'그레인온' 효소 제품",
        "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
+      },
+      {
+       "date": "2026.12",
+       "text": "지난 10월 7일 제도가 시행된 지 두 달여 만이다.1호 제품은 그레인온의 효소 제품으로, 미국·중국·일본·베트남 등 16개국에 수출될 예정이다.이를 시작으로…",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "그레인온 효소 제품, K-상표 부착 첫 제품... 미국·중국 등 16개국 수출",
+       "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=102830"
       }
      ],
-     "n_done": 2,
-     "n_plan": 1,
+     "n_done": 3,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3227,6 +3257,16 @@
        "past": false,
        "hl": "'1호 K-브랜드' 그레인온 효소 출격…\"국가인증 확대\"",
        "url": "https://biz.sbs.co.kr/article_hub/20000353730?division=NAVER"
+      },
+      {
+       "date": "2026.12",
+       "text": "그레인온 효소 제품, K-상표 부착 첫 제품... 미국·중국 등 16개국 수출",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "그레인온 효소 제품, K-상표 부착 첫 제품... 미국·중국 등 16개국 수출",
+       "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=5&item=&no=102830"
       },
       {
        "date": "2026.12",
@@ -3249,7 +3289,7 @@
        "url": "https://www.news1.kr/local/daejeon-chungnam/6391192"
       }
      ],
-     "n_done": 1,
+     "n_done": 2,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
@@ -3486,5 +3526,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-19T11:43:41 KST"
+ "_updated": "2026-12-19T14:05:14 KST"
 }
