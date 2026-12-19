@@ -1331,6 +1331,13 @@
       "date": "2026.12",
       "kind": "approved",
       "label": "예심 승인",
+      "hl": "9개월 만에 작년 실적 넘었다…비앤비코리아, 코스닥 예심 통과",
+      "url": "https://news.tf.co.kr/read/economy/2403105.htm"
+     },
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
       "hl": "비앤비코리아, 상장 예심 통과…미래에셋증권과 IPO 속도",
       "url": "https://www.newspost.kr/news/articleView.html?idxno=228644"
      },
@@ -3479,5 +3486,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-18T17:44:15 KST"
+ "_updated": "2026-12-19T11:43:41 KST"
 }
