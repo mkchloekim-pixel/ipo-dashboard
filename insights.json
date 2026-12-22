@@ -1331,6 +1331,13 @@
       "date": "2026.12",
       "kind": "approved",
       "label": "예심 승인",
+      "hl": "7개월 예심 끝낸 비앤비코리아 구주매출 변수",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49871"
+     },
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
       "hl": "9개월 만에 작년 실적 넘었다…비앤비코리아, 코스닥 예심 통과",
       "url": "https://news.tf.co.kr/read/economy/2403105.htm"
      },
@@ -2549,6 +2556,13 @@
       "date": "2026.12",
       "kind": "offering",
       "label": "공모·수요예측",
+      "hl": "[핀포인트] [피스피스스튜디오] 수익성 악화에도 몸값 높여…주가 80% 폭...",
+      "url": "https://news.dealsitetv.com/articles/180108"
+     },
+     {
+      "date": "2026.12",
+      "kind": "offering",
+      "label": "공모·수요예측",
       "hl": "[피스피스스튜디오 IPO] 공모가 82% 추락…7세 딸은 이태원 63억 주택매...",
       "url": "https://dealsite.co.kr/articles/174862"
      },
@@ -3526,5 +3540,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-21T18:36:52 KST"
+ "_updated": "2026-12-22T13:20:17 KST"
 }
