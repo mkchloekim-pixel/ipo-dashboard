@@ -169,7 +169,7 @@
        "url": "https://www.fashionbiz.co.kr/article/231722"
       }
      ],
-     "n_done": 5,
+     "n_done": 6,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
@@ -242,9 +242,19 @@
        "past": false,
        "hl": "무신사 엠프티, 해외 신진 브랜드 발굴…패션 경쟁력 강화",
        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198906"
+      },
+      {
+       "date": "2026.12",
+       "text": "필리핀을 동남아시아 첫 오프라인 진출지로 선택한 무신사 스탠다드는 현지 시장 안착을 발판으로 해외 사업을 넓혀갈 계획이다",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "‘K-패션 랜드마크’로 진화한 무신사 스탠다드…서울숲·제주 이어 마...",
+       "url": "https://www.sportsseoul.com/news/read/1656737?ref=naver"
       }
      ],
-     "n_done": 9,
+     "n_done": 10,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -305,7 +315,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 17,
+     "n_done": 16,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -792,7 +802,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 7,
+     "n_done": 6,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -856,7 +866,7 @@
        "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
       }
      ],
-     "n_done": 8,
+     "n_done": 7,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -920,7 +930,7 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 19,
+     "n_done": 18,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
@@ -3540,5 +3550,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-22T13:20:17 KST"
+ "_updated": "2026-12-22T15:42:15 KST"
 }
