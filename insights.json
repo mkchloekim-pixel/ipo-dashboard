@@ -761,7 +761,7 @@
        "url": "https://www.etnews.com/20261124000261"
       }
      ],
-     "n_done": 6,
+     "n_done": 5,
      "n_plan": 5,
      "level": "confirmed",
      "tag": "new",
@@ -3590,5 +3590,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-23T14:56:47 KST"
+ "_updated": "2026-12-23T15:33:51 KST"
 }
