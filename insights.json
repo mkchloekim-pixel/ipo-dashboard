@@ -741,6 +741,16 @@
        "url": "http://www.finomy.com/news/articleView.html?idxno=270881"
       },
       {
+       "date": "2026.12",
+       "text": "구다이글로벌의 스킨케어 브랜드 조선미녀가 이탈리아에서 첫 단독 팝업 행사를 열었다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "조선미녀, 이탈리아 첫 단독 팝업…선크림으로 현지 공략",
+       "url": "https://www.mt.co.kr/living/2026/12/23/2026122314510572520"
+      },
+      {
        "date": "2026.11",
        "text": "구다이글로벌의 한방 스킨케어 브랜드 '조선미녀'가 영국 런던에서 진행한 카페 협업 행사에 5000명 넘는 방문객을 모았다",
        "lvl": "done",
@@ -749,20 +759,10 @@
        "past": false,
        "hl": "조선미녀, 런던서 K뷰티 체험 행사···말차 음료로 제품 알려",
        "url": "http://www.finomy.com/news/articleView.html?idxno=266976"
-      },
-      {
-       "date": "2026.11",
-       "text": "조선미녀는 현재 전 세계 170여개국에 제품을 수출하며 북미와 유럽을 비롯해 아시아, 중동, 중남미 등으로 판매 지역을 확대했다",
-       "lvl": "done",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "[K뷰티 세계정복] '조선미녀' 타고 세계로…구다이글로벌, K뷰티 플랫폼...",
-       "url": "https://www.etnews.com/20261124000261"
       }
      ],
-     "n_done": 5,
-     "n_plan": 5,
+     "n_done": 6,
+     "n_plan": 4,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -3590,5 +3590,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-23T15:33:51 KST"
+ "_updated": "2026-12-23T18:03:49 KST"
 }
