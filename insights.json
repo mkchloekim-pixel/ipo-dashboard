@@ -711,6 +711,16 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110574"
       },
       {
+       "date": "2026.12",
+       "text": "조선미녀, 이탈리아 첫 단독 팝업 성료… 유럽시장 공략 가속",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "조선미녀, 이탈리아 첫 단독 팝업 성료… 유럽시장 공략 가속",
+       "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733964"
+      },
+      {
        "date": "2026.11",
        "text": "구다이글로벌의 한방 스킨케어 브랜드 '조선미녀'가 영국 런던에서 진행한 카페 협업 행사에 5000명 넘는 방문객을 모았다",
        "lvl": "done",
@@ -741,8 +751,8 @@
        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610160932431560105545"
       }
      ],
-     "n_done": 4,
-     "n_plan": 0,
+     "n_done": 5,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -2614,6 +2624,26 @@
        "url": "https://www.newspim.com/news/view/20261218000103"
       },
       {
+       "date": "2026.12",
+       "text": "[모닝 리포트] \"피스피스스튜디오, 중국 직진출로 회복 기반…2027년 흑",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "[모닝 리포트] \"피스피스스튜디오, 중국 직진출로 회복 기반…2027년 흑...",
+       "url": "https://www.newspim.com/news/view/20261223000091"
+      },
+      {
+       "date": "2026.12",
+       "text": "NH투자증권 \"피스피스스튜디오, 中 직진출 효과 본격화…내년 흑자전환",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "NH투자증권 \"피스피스스튜디오, 中 직진출 효과 본격화…내년 흑자전환...",
+       "url": "http://www.popcornnews.net/news/articleView.html?idxno=145190"
+      },
+      {
        "date": "2026.11",
        "text": "컨템포러리 패션 브랜드 '마르디 메크르디' 등을 운영하는 이 회사가 중국 내 라이선스 사업을 종료하고 현지 법인 중심의 직접 진출 체제로 전환하는 과정에서, 물…",
        "lvl": "done",
@@ -2632,30 +2662,10 @@
        "past": false,
        "hl": "마르디메크르디, 중국 직진출 후 첫 광군제서 60억 원대 판매",
        "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229080"
-      },
-      {
-       "date": "2026.11",
-       "text": "한편 피스피스스튜디오는 중국 시장에서 기존 라이선스 중심의 사업구조를 현지 법인 기반의 직진출 체제로 전환하고 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "피스피스스튜디오, 태국·마카오·인도네시아 판매 거점 확대",
-       "url": "https://view.asiae.co.kr/article/2026110408585096180"
-      },
-      {
-       "date": "2026.11",
-       "text": "특히 중국 시장에서는 기존 라이선스 중심의 유통 구조를 현지 법인 기반의 직진출 체제로 바꾸고 있으며, 오는 2027년 초 상하이 안푸루(安福路) 거리에 마르디…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "피스피스스튜디오 '마르디 메크르디', 태국 방콕 정규 매장 등 아시아 ...",
-       "url": "https://www.the-stock.kr/news/articleView.html?idxno=33717"
       }
      ],
-     "n_done": 8,
-     "n_plan": 0,
+     "n_done": 10,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -3550,5 +3560,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-22T18:30:58 KST"
+ "_updated": "2026-12-23T12:41:20 KST"
 }
