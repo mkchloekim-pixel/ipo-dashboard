@@ -442,7 +442,15 @@
   },
   "kurly": {
    "ipo": {
-    "signals": []
+    "signals": [
+     {
+      "date": "2026.12",
+      "kind": "delay",
+      "label": "지연·철회",
+      "hl": "상장 철회 트라우마 지울까…컬리 흑자 전환이 깨운 테마주 투심",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517623"
+     }
+    ]
    },
    "global": [
     {
@@ -749,16 +757,6 @@
        "past": false,
        "hl": "조선미녀, 이탈리아 첫 단독 팝업…선크림으로 현지 공략",
        "url": "https://www.mt.co.kr/living/2026/12/23/2026122314510572520"
-      },
-      {
-       "date": "2026.11",
-       "text": "구다이글로벌의 한방 스킨케어 브랜드 '조선미녀'가 영국 런던에서 진행한 카페 협업 행사에 5000명 넘는 방문객을 모았다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "조선미녀, 런던서 K뷰티 체험 행사···말차 음료로 제품 알려",
-       "url": "http://www.finomy.com/news/articleView.html?idxno=266976"
       }
      ],
      "n_done": 6,
@@ -823,7 +821,7 @@
       }
      ],
      "n_done": 6,
-     "n_plan": 0,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -2654,6 +2652,16 @@
        "url": "http://www.popcornnews.net/news/articleView.html?idxno=145190"
       },
       {
+       "date": "2026.12",
+       "text": "NH투자증권은 23일 보고서에서 디자이너 브랜드 '마르디 메크르디'를 운영하는 피스피스스튜디오에 대해 중국 직진출로 실적 회복 기반을 마련했다며 내년",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "NH투자증권 \"피스피스스튜디오, 중국 직진출로 내년 흑자전환 전망\"",
+       "url": "http://www.breaknews.com/1263499"
+      },
+      {
        "date": "2026.11",
        "text": "컨템포러리 패션 브랜드 '마르디 메크르디' 등을 운영하는 이 회사가 중국 내 라이선스 사업을 종료하고 현지 법인 중심의 직접 진출 체제로 전환하는 과정에서, 물…",
        "lvl": "done",
@@ -2662,19 +2670,9 @@
        "past": false,
        "hl": "[특징주] 피스피스스튜디오, 100억 규모 자사주 전량 소각 결정에 20%대...",
        "url": "https://www.widedaily.com/news/articleView.html?idxno=303869"
-      },
-      {
-       "date": "2026.11",
-       "text": "마르디메크르디, 중국 직진출 후 첫 광군제서 60억 원대 판매",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "마르디메크르디, 중국 직진출 후 첫 광군제서 60억 원대 판매",
-       "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229080"
       }
      ],
-     "n_done": 10,
+     "n_done": 11,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -3590,5 +3588,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-23T18:03:49 KST"
+ "_updated": "2026-12-24T12:44:30 KST"
 }
