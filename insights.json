@@ -325,7 +325,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 15,
+     "n_done": 14,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -389,7 +389,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 12,
+     "n_done": 13,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -759,7 +759,7 @@
        "url": "https://www.mt.co.kr/living/2026/12/23/2026122314510572520"
       }
      ],
-     "n_done": 6,
+     "n_done": 5,
      "n_plan": 4,
      "level": "confirmed",
      "tag": "new",
@@ -948,8 +948,8 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 12,
-     "n_plan": 2,
+     "n_done": 10,
+     "n_plan": 0,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -2486,7 +2486,7 @@
       }
      ],
      "n_done": 13,
-     "n_plan": 3,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -3588,5 +3588,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-24T12:44:30 KST"
+ "_updated": "2026-12-24T15:00:52 KST"
 }
