@@ -1357,6 +1357,13 @@
     "signals": [
      {
       "date": "2026.12",
+      "kind": "offering",
+      "label": "공모·수요예측",
+      "hl": "[장외시황] 비앤비코리아, 증권신고서 제출",
+      "url": "https://www.etoday.co.kr/news/view/2665230"
+     },
+     {
+      "date": "2026.12",
       "kind": "approved",
       "label": "예심 승인",
       "hl": "7개월 예심 끝낸 비앤비코리아 구주매출 변수",
@@ -3588,5 +3595,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-24T15:44:28 KST"
+ "_updated": "2026-12-24T18:17:28 KST"
 }
