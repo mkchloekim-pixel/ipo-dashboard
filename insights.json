@@ -264,7 +264,7 @@
        "url": "https://www.sportsseoul.com/news/read/1656737?ref=naver"
       }
      ],
-     "n_done": 9,
+     "n_done": 8,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -325,7 +325,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 14,
+     "n_done": 13,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -389,8 +389,8 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 13,
-     "n_plan": 0,
+     "n_done": 12,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -759,7 +759,7 @@
        "url": "https://www.mt.co.kr/living/2026/12/23/2026122314510572520"
       }
      ],
-     "n_done": 5,
+     "n_done": 6,
      "n_plan": 4,
      "level": "confirmed",
      "tag": "new",
@@ -3595,5 +3595,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-25T12:26:12 KST"
+ "_updated": "2026-12-25T14:56:08 KST"
 }
