@@ -264,7 +264,7 @@
        "url": "https://www.sportsseoul.com/news/read/1656737?ref=naver"
       }
      ],
-     "n_done": 8,
+     "n_done": 9,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -760,7 +760,7 @@
       }
      ],
      "n_done": 6,
-     "n_plan": 4,
+     "n_plan": 5,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -3595,5 +3595,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-26T12:26:04 KST"
+ "_updated": "2026-12-26T14:48:04 KST"
 }
