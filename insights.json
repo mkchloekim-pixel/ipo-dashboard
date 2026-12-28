@@ -262,9 +262,19 @@
        "past": false,
        "hl": "‘K-패션 랜드마크’로 진화한 무신사 스탠다드…서울숲·제주 이어 마...",
        "url": "https://www.sportsseoul.com/news/read/1656737?ref=naver"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사의 자체 브랜드(PB) 무신사 스탠다드도 동남아시아 오프라인 시장에 진출했다",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "'노재팬' 딛고 한국서 매출 2조원 넘긴 유니클로…탑텐·무신사, 동남아...",
+       "url": "https://www.ppss.kr/news/articleView.html?idxno=328834"
       }
      ],
-     "n_done": 9,
+     "n_done": 10,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
@@ -325,7 +335,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 13,
+     "n_done": 14,
      "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
@@ -757,6 +767,16 @@
        "past": false,
        "hl": "조선미녀, 이탈리아 첫 단독 팝업…선크림으로 현지 공략",
        "url": "https://www.mt.co.kr/living/2026/12/23/2026122314510572520"
+      },
+      {
+       "date": "2026.12",
+       "text": "뉴데일리 김보라 기자 = 구다이글로벌의 한방 스킨케어 브랜드 조선미녀가 이탈리아에서 첫 단독 팝업스토어를 선보이며 유럽 시장 내 고객 접점 확대에 나섰다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "조선미녀, 이탈리아 첫 단독 팝업서 브랜드 알려 … 유럽 시장 공략 속...",
+       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350045.html"
       }
      ],
      "n_done": 6,
@@ -3595,5 +3615,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-27T18:24:04 KST"
+ "_updated": "2026-12-28T12:24:40 KST"
 }
