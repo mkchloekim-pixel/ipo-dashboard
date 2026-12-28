@@ -399,8 +399,8 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 13,
-     "n_plan": 1,
+     "n_done": 12,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -1385,6 +1385,13 @@
   "bnb": {
    "ipo": {
     "signals": [
+     {
+      "date": "2026.12",
+      "kind": "offering",
+      "label": "공모·수요예측",
+      "hl": "하이트진로家 비앤비코리아 IPO…미래에셋캐피탈 출자펀드, 희망가 기준...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358716"
+     },
      {
       "date": "2026.12",
       "kind": "offering",
@@ -2852,10 +2859,20 @@
        "past": false,
        "hl": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
        "url": "https://www.mk.co.kr/article/12187401"
+      },
+      {
+       "date": "2026.12",
+       "text": "올해 10월 중국 본토에 첫발을 내디딘 데 이어 광저우의 프리미엄 복합쇼핑몰 타이쿠후이에 출점을 준비 중이다",
+       "lvl": "plan",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "[더벨][마뗑킴은 지금] 중국 본토 40호점 로드맵…다음 행선지 광저우",
+       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211440414360107024"
       }
      ],
      "n_done": 2,
-     "n_plan": 0,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3655,5 +3672,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-28T16:25:24 KST"
+ "_updated": "2026-12-28T19:19:50 KST"
 }
