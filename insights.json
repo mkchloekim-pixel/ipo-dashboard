@@ -28,7 +28,7 @@
       },
       {
        "date": "2026.12",
-       "text": "무신사는 내년 중국과 동남아에 매장을 10곳 이상 추가 출점하고 영국·프랑스·독일 등 유럽 시장까지 깃발을 꽂겠다는 청사진을 그리고 있다",
+       "text": "무신사는 내년 중국과 동남아에 매장을 10곳 이상 추가 출점하고 영국·프랑스·독일 등 유럽 시장까지",
        "lvl": "done",
        "entry": true,
        "exp": true,
@@ -169,7 +169,7 @@
        "url": "https://www.fashionbiz.co.kr/article/231722"
       }
      ],
-     "n_done": 6,
+     "n_done": 5,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
@@ -208,9 +208,29 @@
        "past": false,
        "hl": "[단독] 日·中 이어 대만 찍은 무신사 … 대만 지사장에 '해외통' 발탁",
        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250064.html"
+      },
+      {
+       "date": "2026.12",
+       "text": "내년 신규 출점 규모는 국내 16개, 중국 7개, 일본 3개, 동남아시아 및 대만 13개 등으로 올해(18개)의 두 배 이상이다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "무신사 스탠다드, 내년 40개 매장 신규 출점…올해 두 배 규모",
+       "url": "https://www.sportschosun.com/life/2026-12-29/202612290100165670012385"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사는 중국과 일본에서 매장을 늘리는 한편 동남아시아와 대만으로 진출 지역을 넓힌다",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "무신사, 내년엔 해외 매장을 국내보다 더 많이 연다 : 아시아에 23곳 출...",
+       "url": "https://www.huffingtonpost.kr/article/263324"
       }
      ],
-     "n_done": 3,
+     "n_done": 5,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -274,8 +294,8 @@
        "url": "https://www.ppss.kr/news/articleView.html?idxno=328834"
       }
      ],
-     "n_done": 8,
-     "n_plan": 1,
+     "n_done": 10,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -335,8 +355,8 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 10,
-     "n_plan": 1,
+     "n_done": 8,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -399,8 +419,8 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 12,
-     "n_plan": 1,
+     "n_done": 13,
+     "n_plan": 4,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -2962,10 +2982,20 @@
        "past": false,
        "hl": "K패션 대표주자 마뗑킴…내년 해외매장 40곳 추가",
        "url": "https://www.mk.co.kr/article/12244362"
+      },
+      {
+       "date": "2025.12",
+       "text": "최근 K패션의 위상이 높아지자 이들 브랜드는 한국을 넘어 중화권, 동남아시아, 유럽, 중동 등을 공략하는 데",
+       "lvl": "plan",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "유럽·중동까지…'K패션 신화' 쓰는 하고하우스",
+       "url": "https://www.hankyung.com/article/2025121425741"
       }
      ],
      "n_done": 1,
-     "n_plan": 0,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -3025,7 +3055,7 @@
        "url": "https://www.mk.co.kr/article/12205425"
       }
      ],
-     "n_done": 8,
+     "n_done": 7,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
@@ -3087,7 +3117,7 @@
       }
      ],
      "n_done": 5,
-     "n_plan": 0,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3207,6 +3237,27 @@
      "tag": "expand",
      "date": "2026.12",
      "key": true
+    },
+    {
+     "region": "유럽",
+     "items": [
+      {
+       "date": "2025.12",
+       "text": "최근 K패션의 위상이 높아지자 이들 브랜드는 한국을 넘어 중화권, 동남아시아, 유럽, 중동 등을 공략하는 데",
+       "lvl": "plan",
+       "entry": false,
+       "exp": true,
+       "past": false,
+       "hl": "유럽·중동까지…'K패션 신화' 쓰는 하고하우스",
+       "url": "https://www.hankyung.com/article/2025121425741"
+      }
+     ],
+     "n_done": 0,
+     "n_plan": 1,
+     "level": "weak",
+     "tag": "weak",
+     "date": "2025.12",
+     "key": false
     }
    ],
    "investors": [],
@@ -3700,5 +3751,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-29T13:59:38 KST"
+ "_updated": "2026-12-29T16:02:18 KST"
 }
