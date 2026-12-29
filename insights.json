@@ -400,7 +400,7 @@
       }
      ],
      "n_done": 12,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -851,7 +851,7 @@
       }
      ],
      "n_done": 7,
-     "n_plan": 1,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -1385,6 +1385,13 @@
   "bnb": {
    "ipo": {
     "signals": [
+     {
+      "date": "2026.12",
+      "kind": "approved",
+      "label": "예심 승인",
+      "hl": "[더벨][비앤비코리아 IPO] 시가총액 최대 4300억대 겨냥, ODM 4곳 비교기...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612241047211080107175"
+     },
      {
       "date": "2026.12",
       "kind": "offering",
@@ -2944,6 +2951,27 @@
      "key": true
     },
     {
+     "region": "중동",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "2년만에 일본 등 10개국 진출 말레이, UAE 등 신규시장 개척 패션 브랜드 '마뗑킴'이 해외에서 오프라인",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "K패션 대표주자 마뗑킴…내년 해외매장 40곳 추가",
+       "url": "https://www.mk.co.kr/article/12244362"
+      }
+     ],
+     "n_done": 1,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "new",
+     "date": "2026.12",
+     "key": true
+    },
+    {
      "region": "일본",
      "items": [
       {
@@ -2977,6 +3005,16 @@
        "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229867"
       },
       {
+       "date": "2026.12",
+       "text": "2년만에 일본 등 10개국 진출 말레이, UAE 등 신규시장 개척 패션 브랜드 '마뗑킴'이 해외에서 오프라인",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "K패션 대표주자 마뗑킴…내년 해외매장 40곳 추가",
+       "url": "https://www.mk.co.kr/article/12244362"
+      },
+      {
        "date": "2026.11",
        "text": "이날 파르코는 한국 대표 패션 브랜드 '마뗑킴' 매장(일본 5호점) 개점으로 북적였다",
        "lvl": "done",
@@ -2985,19 +3023,9 @@
        "past": false,
        "hl": "\"일본 전역이 푹 빠졌다\"… K패션 마뗑킴 거침없는 질주",
        "url": "https://www.mk.co.kr/article/12205425"
-      },
-      {
-       "date": "2026.10",
-       "text": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "'마뗑킴' 해외시장 공략 잰걸음 … 이달만 中·日·베트남 4개 출점",
-       "url": "https://www.mk.co.kr/article/12187401"
       }
      ],
-     "n_done": 7,
+     "n_done": 8,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "expand",
@@ -3672,5 +3700,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-28T19:19:50 KST"
+ "_updated": "2026-12-29T13:59:38 KST"
 }
