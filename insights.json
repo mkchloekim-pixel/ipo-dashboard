@@ -355,7 +355,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 8,
+     "n_done": 11,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
@@ -809,7 +809,7 @@
        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350045.html"
       }
      ],
-     "n_done": 6,
+     "n_done": 7,
      "n_plan": 5,
      "level": "confirmed",
      "tag": "new",
@@ -2249,39 +2249,28 @@
    },
    "global": [
     {
-     "region": "호주",
+     "region": "유럽",
      "items": [
       {
-       "date": "2026.11",
-       "text": "-신규 라인 중심 제품 홍보 및 체험형 이벤트 진행…현지 소비자 접점 확대 글로벌 스킨케어 브랜드 성분에디터가 Boniik을 통해 호주 백화점 Myer에 정식…",
+       "date": "2026.12",
+       "text": "성분에디터, 이탈리아 밀라노 팝업스토어 성료… 유럽 시장 내 브랜드",
        "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "성분에디터, 호주 Myer 팝업서 K-뷰티 브랜드 매출 상위권 기록",
-       "url": "https://www.etoday.co.kr/news/view/2653544"
-      },
-      {
-       "date": "2026.11",
-       "text": "성분에디터, 호주 Myer 팝업 통해 현지 시장 공략...K-뷰티 입점 브랜드",
-       "lvl": "plan",
        "entry": false,
        "exp": true,
        "past": false,
-       "hl": "성분에디터, 호주 Myer 팝업 통해 현지 시장 공략...K-뷰티 입점 브랜드...",
-       "url": "http://www.beyondpost.co.kr/view.php?ud=202611261928121936cf2d78c68_30"
-      }
-     ],
-     "n_done": 1,
-     "n_plan": 1,
-     "level": "confirmed",
-     "tag": "new",
-     "date": "2026.11",
-     "key": true
-    },
-    {
-     "region": "유럽",
-     "items": [
+       "hl": "성분에디터, 이탈리아 밀라노 팝업스토어 성료… 유럽 시장 내 브랜드 ...",
+       "url": "https://www.etoday.co.kr/news/view/2666220"
+      },
+      {
+       "date": "2026.12",
+       "text": "성분에디터, 유럽 리테일 체인 'Normal' 입점…14개국 1,100여 개 매장서",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "성분에디터, 유럽 리테일 체인 'Normal' 입점…14개국 1,100여 개 매장서...",
+       "url": "http://www.e2news.com/news/articleView.html?idxno=337578"
+      },
       {
        "date": "2026.09",
        "text": "성분에디터는 현재 유럽 15개국 980여 개 매장에 입점해 있으며, 연말까지 유럽 내 판매처를 2500곳",
@@ -2311,23 +2300,44 @@
        "past": true,
        "hl": "美·유럽 사로잡은 콜라겐팩...올리브인터내셔널 매출 2천억 눈앞",
        "url": "http://www.fnnews.com/news/202512081820152004"
+      }
+     ],
+     "n_done": 5,
+     "n_plan": 2,
+     "level": "confirmed",
+     "tag": "expand",
+     "date": "2026.12",
+     "key": true
+    },
+    {
+     "region": "호주",
+     "items": [
+      {
+       "date": "2026.11",
+       "text": "-신규 라인 중심 제품 홍보 및 체험형 이벤트 진행…현지 소비자 접점 확대 글로벌 스킨케어 브랜드 성분에디터가 Boniik을 통해 호주 백화점 Myer에 정식…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "성분에디터, 호주 Myer 팝업서 K-뷰티 브랜드 매출 상위권 기록",
+       "url": "https://www.etoday.co.kr/news/view/2653544"
       },
       {
-       "date": "2026.10",
-       "text": "올리브인터내셔널 '밀크터치' \"북미·유럽 공략 위한 인재 채용\"",
+       "date": "2026.11",
+       "text": "성분에디터, 호주 Myer 팝업 통해 현지 시장 공략...K-뷰티 입점 브랜드",
        "lvl": "plan",
        "entry": false,
        "exp": true,
        "past": false,
-       "hl": "올리브인터내셔널 '밀크터치' \"북미·유럽 공략 위한 인재 채용\"",
-       "url": "https://www.fnnews.com/news/202610300852568212"
+       "hl": "성분에디터, 호주 Myer 팝업 통해 현지 시장 공략...K-뷰티 입점 브랜드...",
+       "url": "http://www.beyondpost.co.kr/view.php?ud=202611261928121936cf2d78c68_30"
       }
      ],
-     "n_done": 3,
+     "n_done": 1,
      "n_plan": 1,
      "level": "confirmed",
-     "tag": "expand",
-     "date": "2026.10",
+     "tag": "new",
+     "date": "2026.11",
      "key": true
     },
     {
@@ -3751,5 +3761,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-29T18:59:17 KST"
+ "_updated": "2026-12-30T12:46:46 KST"
 }
