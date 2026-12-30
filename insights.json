@@ -231,7 +231,7 @@
       }
      ],
      "n_done": 5,
-     "n_plan": 0,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -294,8 +294,8 @@
        "url": "https://www.ppss.kr/news/articleView.html?idxno=328834"
       }
      ],
-     "n_done": 10,
-     "n_plan": 2,
+     "n_done": 6,
+     "n_plan": 4,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -355,8 +355,8 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 11,
-     "n_plan": 2,
+     "n_done": 21,
+     "n_plan": 4,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -419,8 +419,8 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 13,
-     "n_plan": 4,
+     "n_done": 12,
+     "n_plan": 3,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -800,7 +800,7 @@
       },
       {
        "date": "2026.12",
-       "text": "뉴데일리 김보라 기자 = 구다이글로벌의 한방 스킨케어 브랜드 조선미녀가 이탈리아에서 첫 단독 팝업스토어를 선보이며 유럽 시장 내 고객 접점 확대에 나섰다",
+       "text": "한방 스킨케어 브랜드 조선미녀가 이탈리아에서 첫 단독 팝업스토어를 선보이며 유럽 시장 내 고객 접점",
        "lvl": "done",
        "entry": false,
        "exp": true,
@@ -998,7 +998,7 @@
        "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
       }
      ],
-     "n_done": 9,
+     "n_done": 8,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
@@ -3761,5 +3761,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-30T12:46:46 KST"
+ "_updated": "2026-12-30T15:13:00 KST"
 }
