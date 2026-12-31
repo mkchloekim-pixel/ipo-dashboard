@@ -238,7 +238,7 @@
       }
      ],
      "n_done": 5,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -302,74 +302,10 @@
       }
      ],
      "n_done": 6,
-     "n_plan": 4,
+     "n_plan": 3,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
-     "key": true
-    },
-    {
-     "region": "일본",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "무센트, 일리고 등 무신사 글로벌 스토어의 일본 판매 상위 10개 브랜드 중 7개와 유망 신진 브랜드 5개, 코트라 해외진출 지원사업으로 선발한 24개 중소 브…",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 도쿄 시부야서 98개 K-패션·뷰티 브랜드 연말 총결산 팝업",
-       "url": "https://www.mydaily.co.kr/page/view/2026120216360813989"
-      },
-      {
-       "date": "2026.12",
-       "text": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
-       "url": "https://www.ajunews.com/view/20261202140454311"
-      },
-      {
-       "date": "2026.12",
-       "text": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
-       "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
-      },
-      {
-       "date": "2026.12",
-       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
-       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
-      },
-      {
-       "date": "2026.12",
-       "text": "(사진=무신사, 조조타운) 지난달 막을 내린 무신사 일본 오사카 팝업에 약 8만명이 방문하며 역대 최대를 기록했다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "中·日서 '130억 수업료' 낸 무신사…내년 도쿄 상설점서 승부수",
-       "url": "https://www.theguru.co.kr/news/article.html?no=110523"
-      }
-     ],
-     "n_done": 20,
-     "n_plan": 5,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.12",
-     "base": true,
-     "note": "일본 법인 운영",
-     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
     },
     {
@@ -426,13 +362,77 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 13,
-     "n_plan": 3,
+     "n_done": 16,
+     "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
      "base": true,
      "note": "중국(상하이) 법인 운영",
+     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
+     "key": true
+    },
+    {
+     "region": "일본",
+     "items": [
+      {
+       "date": "2026.12",
+       "text": "무센트, 일리고 등 무신사 글로벌 스토어의 일본 판매 상위 10개 브랜드 중 7개와 유망 신진 브랜드 5개, 코트라 해외진출 지원사업으로 선발한 24개 중소 브…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 도쿄 시부야서 98개 K-패션·뷰티 브랜드 연말 총결산 팝업",
+       "url": "https://www.mydaily.co.kr/page/view/2026120216360813989"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
+       "url": "https://www.ajunews.com/view/20261202140454311"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
+       "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
+       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
+      },
+      {
+       "date": "2026.12",
+       "text": "(사진=무신사, 조조타운) 지난달 막을 내린 무신사 일본 오사카 팝업에 약 8만명이 방문하며 역대 최대를 기록했다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "中·日서 '130억 수업료' 낸 무신사…내년 도쿄 상설점서 승부수",
+       "url": "https://www.theguru.co.kr/news/article.html?no=110523"
+      }
+     ],
+     "n_done": 19,
+     "n_plan": 4,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2026.12",
+     "base": true,
+     "note": "일본 법인 운영",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
     },
@@ -3768,5 +3768,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-31T12:55:43 KST"
+ "_updated": "2026-12-31T15:11:54 KST"
 }
