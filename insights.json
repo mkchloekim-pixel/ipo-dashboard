@@ -362,7 +362,7 @@
        "url": "https://www.theguru.co.kr/news/article.html?no=110523"
       }
      ],
-     "n_done": 21,
+     "n_done": 20,
      "n_plan": 5,
      "level": "confirmed",
      "tag": "ongoing",
@@ -426,7 +426,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 12,
+     "n_done": 13,
      "n_plan": 3,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2310,7 +2310,7 @@
       }
      ],
      "n_done": 5,
-     "n_plan": 2,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "expand",
      "date": "2026.12",
@@ -3768,5 +3768,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-30T18:50:54 KST"
+ "_updated": "2026-12-31T12:55:43 KST"
 }
