@@ -74,7 +74,7 @@
        "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
       }
      ],
-     "n_done": 21,
+     "n_done": 17,
      "n_plan": 4,
      "level": "confirmed",
      "tag": "ongoing",
@@ -426,7 +426,7 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 17,
+     "n_done": 14,
      "n_plan": 2,
      "level": "confirmed",
      "tag": "ongoing",
@@ -3697,5 +3697,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2027-01-01T13:05:31 KST"
+ "_updated": "2027-01-01T15:47:03 KST"
 }
