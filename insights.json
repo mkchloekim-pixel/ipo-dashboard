@@ -21,6 +21,70 @@
    },
    "global": [
     {
+     "region": "일본",
+     "items": [
+      {
+       "date": "2027.01",
+       "text": "무신사, 2026년 일본 팝업에 23만명 방문…K패션 브랜드 160여 곳 해외 판",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": true,
+       "hl": "무신사, 2026년 일본 팝업에 23만명 방문…K패션 브랜드 160여 곳 해외 판...",
+       "url": "http://www.ktnews.com/news/articleView.html?idxno=151251"
+      },
+      {
+       "date": "2027.01",
+       "text": "무신사, 日 거래액 역대 최고…'유즈드 페스티벌' 전년 동기 7배 상승",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 日 거래액 역대 최고…'유즈드 페스티벌' 전년 동기 7배 상승",
+       "url": "http://www.sisacast.kr/news/articleView.html?idxno=103892"
+      },
+      {
+       "date": "2026.12",
+       "text": "무센트, 일리고 등 무신사 글로벌 스토어의 일본 판매 상위 10개 브랜드 중 7개와 유망 신진 브랜드 5개, 코트라 해외진출 지원사업으로 선발한 24개 중소 브…",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 도쿄 시부야서 98개 K-패션·뷰티 브랜드 연말 총결산 팝업",
+       "url": "https://www.mydaily.co.kr/page/view/2026120216360813989"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
+       "url": "https://www.ajunews.com/view/20261202140454311"
+      },
+      {
+       "date": "2026.12",
+       "text": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
+       "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
+      }
+     ],
+     "n_done": 21,
+     "n_plan": 4,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2027.01",
+     "base": true,
+     "note": "일본 법인 운영",
+     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
+     "key": true
+    },
+    {
      "region": "유럽",
      "items": [
       {
@@ -369,70 +433,6 @@
      "date": "2026.12",
      "base": true,
      "note": "중국(상하이) 법인 운영",
-     "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
-     "key": true
-    },
-    {
-     "region": "일본",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "무센트, 일리고 등 무신사 글로벌 스토어의 일본 판매 상위 10개 브랜드 중 7개와 유망 신진 브랜드 5개, 코트라 해외진출 지원사업으로 선발한 24개 중소 브…",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 도쿄 시부야서 98개 K-패션·뷰티 브랜드 연말 총결산 팝업",
-       "url": "https://www.mydaily.co.kr/page/view/2026120216360813989"
-      },
-      {
-       "date": "2026.12",
-       "text": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 日 도쿄서 연말 팝업 개최…역대 최다 98개 브랜드 참여",
-       "url": "https://www.ajunews.com/view/20261202140454311"
-      },
-      {
-       "date": "2026.12",
-       "text": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 日 연말 팝업 개최…K패션·뷰티 98개 브랜드 집결",
-       "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
-      },
-      {
-       "date": "2026.12",
-       "text": "무신사는 글로벌 스토어를 통해 중국과 일본, 미국 등 13개 지역에서 4000여개 국내 패션·뷰티 브랜드를 선보이고 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "무신사, 산업통상부 장관 표창…상생·협력문화 확산 공로",
-       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431380"
-      },
-      {
-       "date": "2026.12",
-       "text": "(사진=무신사, 조조타운) 지난달 막을 내린 무신사 일본 오사카 팝업에 약 8만명이 방문하며 역대 최대를 기록했다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "中·日서 '130억 수업료' 낸 무신사…내년 도쿄 상설점서 승부수",
-       "url": "https://www.theguru.co.kr/news/article.html?no=110523"
-      }
-     ],
-     "n_done": 19,
-     "n_plan": 4,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.12",
-     "base": true,
-     "note": "일본 법인 운영",
      "src": "https://www.ceoscoredaily.com/page/view/2026071016174537968",
      "key": true
     },
@@ -2299,20 +2299,20 @@
        "url": "http://www.ktnews.com/news/articleView.html?idxno=148944"
       },
       {
-       "date": "2025.12",
-       "text": "올리브인터내셔널 이진호 대표는 \"성분에디터 등 뷰티 브랜드가 고함량 성분에 확실한 효과로 북미와 유럽, 일본 등 해외 시장에서 수요가 활발하다\"며 \"지난해 매출…",
-       "lvl": "done",
+       "date": "2026.10",
+       "text": "올리브인터내셔널 '밀크터치' \"북미·유럽 공략 위한 인재 채용\"",
+       "lvl": "plan",
        "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "美·유럽 사로잡은 콜라겐팩...올리브인터내셔널 매출 2천억 눈앞",
-       "url": "http://www.fnnews.com/news/202512081820152004"
+       "exp": true,
+       "past": false,
+       "hl": "올리브인터내셔널 '밀크터치' \"북미·유럽 공략 위한 인재 채용\"",
+       "url": "https://www.fnnews.com/news/202610300852568212"
       }
      ],
-     "n_done": 5,
+     "n_done": 4,
      "n_plan": 1,
      "level": "confirmed",
-     "tag": "expand",
+     "tag": "new",
      "date": "2026.12",
      "key": true
     },
@@ -2359,24 +2359,14 @@
        "past": false,
        "hl": "밀크터치, 인도네시아 자카르타서 브랜드 런칭 팝업스토어 성료…글로...",
        "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=249348"
-      },
-      {
-       "date": "2025.12",
-       "text": "K-뷰티 성분주의 ‘성분에디터’, 인도네시아 상륙…소시올라 독점 유통",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "K-뷰티 성분주의 ‘성분에디터’, 인도네시아 상륙…소시올라 독점 유통",
-       "url": "https://www.g-enews.com/view.php?ud=2025121007525960850c8c1c064d_1"
       }
      ],
-     "n_done": 2,
+     "n_done": 1,
      "n_plan": 0,
      "level": "confirmed",
-     "tag": "ongoing",
+     "tag": "new",
      "date": "2026.11",
-     "key": false
+     "key": true
     },
     {
      "region": "일본",
@@ -2400,19 +2390,9 @@
        "past": false,
        "hl": "올리브인터내셔널 '밀크터치' \"북미·유럽 공략 위한 인재 채용\"",
        "url": "https://www.fnnews.com/news/202610300852568212"
-      },
-      {
-       "date": "2025.12",
-       "text": "올리브인터내셔널 이진호 대표는 \"성분에디터 등 뷰티 브랜드가 고함량 성분에 확실한 효과로 북미와 유럽, 일본 등 해외 시장에서 수요가 활발하다\"며 \"지난해 매출…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "美·유럽 사로잡은 콜라겐팩...올리브인터내셔널 매출 2천억 눈앞",
-       "url": "http://www.fnnews.com/news/202512081820152004"
       }
      ],
-     "n_done": 3,
+     "n_done": 2,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2422,16 +2402,6 @@
     {
      "region": "미국",
      "items": [
-      {
-       "date": "2025.12",
-       "text": "올리브인터내셔널 이진호 대표는 \"성분에디터 등 뷰티 브랜드가 고함량 성분에 확실한 효과로 북미와 유럽, 일본 등 해외 시장에서 수요가 활발하다\"며 \"지난해 매출…",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "美·유럽 사로잡은 콜라겐팩...올리브인터내셔널 매출 2천억 눈앞",
-       "url": "http://www.fnnews.com/news/202512081820152004"
-      },
       {
        "date": "2026.10",
        "text": "올리브인터내셔널 '밀크터치' \"북미·유럽 공략 위한 인재 채용\"",
@@ -2443,10 +2413,10 @@
        "url": "https://www.fnnews.com/news/202610300852568212"
       }
      ],
-     "n_done": 1,
+     "n_done": 0,
      "n_plan": 1,
-     "level": "confirmed",
-     "tag": "ongoing",
+     "level": "weak",
+     "tag": "weak",
      "date": "2026.10",
      "key": false
     }
@@ -2635,16 +2605,6 @@
      "region": "동남아",
      "items": [
       {
-       "date": "2025.12",
-       "text": "말본골프는 국내 골프 비수기인 겨울철에 동남아 등 해외로 향하는 골퍼들을 위해 2023년부터 시즌성 컬렉션을 선보여 왔다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": true,
-       "hl": "말본골프, 해외 여행족 겨냥 '골프 앤 요트' 컬렉션 출시",
-       "url": "https://www.onews.tv/news/articleView.html?idxno=268409"
-      },
-      {
        "date": "2026.07",
        "text": "주요 매장 해외 관광객 매출 80~90% 달해 중국, 일본, 동남아 이어 미국 진출도 추진 하이라이트브랜즈(대표 이준권)가 라이프스타일 브랜드 '코닥어패럴(Ko…",
        "lvl": "plan",
@@ -2655,10 +2615,10 @@
        "url": "http://www.apparelnews.co.kr/news/news_view/?idx=226394"
       }
      ],
-     "n_done": 1,
+     "n_done": 0,
      "n_plan": 1,
-     "level": "confirmed",
-     "tag": "ongoing",
+     "level": "weak",
+     "tag": "weak",
      "date": "2026.07",
      "key": false
     }
@@ -2999,20 +2959,10 @@
        "past": false,
        "hl": "K패션 대표주자 마뗑킴…내년 해외매장 40곳 추가",
        "url": "https://www.mk.co.kr/article/12244362"
-      },
-      {
-       "date": "2025.12",
-       "text": "최근 K패션의 위상이 높아지자 이들 브랜드는 한국을 넘어 중화권, 동남아시아, 유럽, 중동 등을 공략하는 데",
-       "lvl": "plan",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "유럽·중동까지…'K패션 신화' 쓰는 하고하우스",
-       "url": "https://www.hankyung.com/article/2025121425741"
       }
      ],
      "n_done": 1,
-     "n_plan": 1,
+     "n_plan": 0,
      "level": "confirmed",
      "tag": "new",
      "date": "2026.12",
@@ -3134,7 +3084,7 @@
       }
      ],
      "n_done": 5,
-     "n_plan": 1,
+     "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3254,27 +3204,6 @@
      "tag": "expand",
      "date": "2026.12",
      "key": true
-    },
-    {
-     "region": "유럽",
-     "items": [
-      {
-       "date": "2025.12",
-       "text": "최근 K패션의 위상이 높아지자 이들 브랜드는 한국을 넘어 중화권, 동남아시아, 유럽, 중동 등을 공략하는 데",
-       "lvl": "plan",
-       "entry": false,
-       "exp": true,
-       "past": false,
-       "hl": "유럽·중동까지…'K패션 신화' 쓰는 하고하우스",
-       "url": "https://www.hankyung.com/article/2025121425741"
-      }
-     ],
-     "n_done": 0,
-     "n_plan": 1,
-     "level": "weak",
-     "tag": "weak",
-     "date": "2025.12",
-     "key": false
     }
    ],
    "investors": [],
@@ -3349,7 +3278,7 @@
       }
      ],
      "n_done": 1,
-     "n_plan": 6,
+     "n_plan": 5,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -3768,5 +3697,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2026-12-31T18:50:22 KST"
+ "_updated": "2027-01-01T13:05:31 KST"
 }
