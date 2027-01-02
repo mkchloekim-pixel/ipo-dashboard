@@ -74,7 +74,7 @@
        "url": "https://www.cstimes.com/news/articleView.html?idxno=730379"
       }
      ],
-     "n_done": 17,
+     "n_done": 15,
      "n_plan": 4,
      "level": "confirmed",
      "tag": "ongoing",
@@ -365,7 +365,7 @@
        "url": "https://www.ppss.kr/news/articleView.html?idxno=328834"
       }
      ],
-     "n_done": 6,
+     "n_done": 5,
      "n_plan": 3,
      "level": "confirmed",
      "tag": "new",
@@ -426,8 +426,8 @@
        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511472"
       }
      ],
-     "n_done": 14,
-     "n_plan": 2,
+     "n_done": 13,
+     "n_plan": 1,
      "level": "confirmed",
      "tag": "ongoing",
      "date": "2026.12",
@@ -816,7 +816,7 @@
        "url": "https://www.mt.co.kr/living/2026/12/03/2026120209230677630"
       }
      ],
-     "n_done": 8,
+     "n_done": 7,
      "n_plan": 0,
      "level": "confirmed",
      "tag": "ongoing",
@@ -2684,8 +2684,8 @@
        "text": "[모닝 리포트] \"피스피스스튜디오, 중국 직진출 효과 가시화\"",
        "lvl": "done",
        "entry": true,
-       "exp": true,
-       "past": false,
+       "exp": false,
+       "past": true,
        "hl": "[모닝 리포트] \"피스피스스튜디오, 중국 직진출 효과 가시화\"",
        "url": "https://www.newspim.com/news/view/20261218000103"
       },
@@ -3697,5 +3697,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2027-01-02T12:44:02 KST"
+ "_updated": "2027-01-02T15:02:16 KST"
 }
