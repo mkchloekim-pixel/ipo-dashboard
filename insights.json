@@ -763,6 +763,70 @@
    },
    "global": [
     {
+     "region": "미국",
+     "items": [
+      {
+       "date": "2027.01",
+       "text": "지난해 7월 미국 세포라 420개 매장에서 판매를 시작한 조선미녀는 올해 하반기 입점 지점을 약 1800개로 늘렸다",
+       "lvl": "done",
+       "entry": false,
+       "exp": true,
+       "past": true,
+       "hl": "[2027 K뷰티 리포트②] 메디큐브·조선미녀 그다음은…에이피알·구다이...",
+       "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=132124"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
+       "url": "https://www.hankyung.com/article/2026120255051"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
+       "lvl": "done",
+       "entry": true,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
+       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
+      },
+      {
+       "date": "2026.12",
+       "text": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
+       "lvl": "done",
+       "entry": true,
+       "exp": true,
+       "past": false,
+       "hl": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
+       "url": "https://news.tf.co.kr/read/economy/2395848.htm"
+      },
+      {
+       "date": "2026.12",
+       "text": "해외에서는 일본과 미국에 현지 법인을 마련해 글로벌 유통 체계를 강화하고 있다",
+       "lvl": "done",
+       "entry": false,
+       "exp": false,
+       "past": false,
+       "hl": "구다이글로벌, 호주 법인 설립…\"유통 체계 강화\"",
+       "url": "https://www.mt.co.kr/living/2026/12/03/2026120209230677630"
+      }
+     ],
+     "n_done": 8,
+     "n_plan": 0,
+     "level": "confirmed",
+     "tag": "ongoing",
+     "date": "2027.01",
+     "base": true,
+     "note": "미국 법인(구다이글로벌 USA) 유통 거점",
+     "src": "https://www.goodai-global.com/ko",
+     "key": true
+    },
+    {
      "region": "유럽",
      "items": [
       {
@@ -884,70 +948,6 @@
      "date": "2026.12",
      "base": true,
      "note": "일본 법인(구다이글로벌 Japan) 유통 거점",
-     "src": "https://www.goodai-global.com/ko",
-     "key": true
-    },
-    {
-     "region": "미국",
-     "items": [
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 美·日 이어 호주법인 설립",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 美·日 이어 호주법인 설립",
-       "url": "https://www.hankyung.com/article/2026120255051"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 일본·미국 이어 호주 법인 설립…‘조선미녀’ 유통망 ...",
-       "url": "https://www.mydaily.co.kr/page/view/2026120217020015505"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
-       "lvl": "done",
-       "entry": true,
-       "exp": true,
-       "past": false,
-       "hl": "구다이글로벌, 호주 법인 설립…일본·미국 이어 해외 사업 확대",
-       "url": "https://news.tf.co.kr/read/economy/2395848.htm"
-      },
-      {
-       "date": "2026.12",
-       "text": "해외에서는 일본과 미국에 현지 법인을 마련해 글로벌 유통 체계를 강화하고 있다",
-       "lvl": "done",
-       "entry": false,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 호주 법인 설립…\"유통 체계 강화\"",
-       "url": "https://www.mt.co.kr/living/2026/12/03/2026120209230677630"
-      },
-      {
-       "date": "2026.12",
-       "text": "구다이글로벌, 미국·일본 찍고 호주 현지 법인 설립...글로벌 유통망",
-       "lvl": "done",
-       "entry": true,
-       "exp": false,
-       "past": false,
-       "hl": "구다이글로벌, 미국·일본 찍고 호주 현지 법인 설립...글로벌 유통망 ...",
-       "url": "https://www.greened.kr/news/articleView.html?idxno=356320"
-      }
-     ],
-     "n_done": 7,
-     "n_plan": 0,
-     "level": "confirmed",
-     "tag": "ongoing",
-     "date": "2026.12",
-     "base": true,
-     "note": "미국 법인(구다이글로벌 USA) 유통 거점",
      "src": "https://www.goodai-global.com/ko",
      "key": true
     },
@@ -3697,5 +3697,5 @@
   }
  },
  "_rules": 17,
- "_updated": "2027-01-01T19:10:50 KST"
+ "_updated": "2027-01-02T12:44:02 KST"
 }
